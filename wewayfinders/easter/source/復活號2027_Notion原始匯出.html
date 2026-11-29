@@ -1,0 +1,798 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>復活號2027</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+	/* Paint a complete callout box on every PDF page fragment. */
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+
+/* For default-background callouts, render the border outline. */
+.callout.block-color-default_background {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+/*
+ * Toggles and callouts hold arbitrary content, so they can easily be taller
+ * than a page. They must stay breakable: avoiding breaks inside them makes
+ * Chromium push the whole block onto the next page, which leaves the previous
+ * page mostly empty before every long toggle.
+ */
+details,
+aside {
+	margin: 1.25em 0;
+}
+
+/* Keep a toggle's title on the same page as the start of its content. */
+summary {
+	page-break-after: avoid;
+	break-after: avoid;
+}
+
+/*
+ * Toggle headings render as <h1/h2/h3 style="display:inline-block"> inside
+ * <summary>. Without this reset, the heading's margin-top pushes it below the
+ * ::marker (▼), so the triangle and the title appear on separate lines.
+ */
+summary h1,
+summary h2,
+summary h3,
+summary h4 {
+	margin-top: 0;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+
+	table.collection-content {
+		width: 100%;
+		table-layout: fixed;
+	}
+
+	table.collection-content th,
+	table.collection-content td {
+		overflow-wrap: anywhere;
+	}
+
+	table.collection-content td > .user,
+	table.collection-content td > time {
+		white-space: pre-wrap;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content-wrapper {
+	overflow-x: auto;
+}
+
+@media only print {
+	.collection-content-wrapper {
+		overflow-x: visible;
+	}
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding-inline: 0.125rem;
+	padding-block: 0.375rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+table {
+	border-collapse: collapse;
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol.numbered-list.numbered-list-digits-2 {
+	padding-inline-start: 2em;
+}
+
+ol.numbered-list.numbered-list-digits-3plus {
+	padding-inline-start: 2.4em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+/*
+ * Render emoji icons using a ::before pseudo-element to keep the glyph
+ * out of the DOM textContent traversal. This avoids double-rendering icons
+ * in callouts and page titles.
+ * NOTE(slim/html-export-pseudo-icons): I can't tagref this because it will
+ * flag as a duplicate tag after codegen.
+ */
+.icon[data-emoji]::before {
+	content: attr(data-emoji);
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	margin-right: 0.4em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.tab {
+	margin: 1.25em 0;
+	padding-inline: 1rem;
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style></head><body><article id="3c8220e6-7311-808f-a5d6-f9cb2445f6a3" class="page sans"><header><h1 class="page-title" dir="auto">復活號2027</h1><p class="page-description" dir="auto"></p><table class="properties"><tbody><tr class="property-row property-row-multi_select"><th><span class="icon property-icon"><img src="https://app.notion.com/icons/list_gray.svg" style="width:14px;height:14px;display:block"/></span>教材版本</th><td><span class="selected-value select-value-color-blue">V 1.1</span></td></tr><tr class="property-row property-row-text"><th><span class="icon property-icon"><img src="https://app.notion.com/icons/description_gray.svg" style="width:14px;height:14px;display:block"/></span>課程主題</th><td>因為你值得</td></tr><tr class="property-row property-row-status"><th><span class="icon property-icon"><img src="https://app.notion.com/icons/burst_gray.svg" style="width:14px;height:14px;display:block"/></span>開發Status</th><td><span class="status-value"><div class="status-dot"></div>撰寫中</span></td></tr></tbody></table></header><div class="page-body"><h1 id="3c8220e6-7311-80cb-abea-e3545b0e7c95" class="" dir="auto">復活號教案架構</h1><hr id="3fa220e6-7311-80e7-b8e9-f3d2c5515100" dir="auto"/><figure id="3fa220e6-7311-80ba-91d1-e74be20528de" class="image" data-notion-image="%E5%BE%A9%E6%B4%BB%E8%99%9F%E6%95%99%E6%A1%88%E8%A6%8F%E5%8A%83_%E6%9E%B6%E6%A7%8B_1015.jpg" dir="ltr"><a href="%E5%BE%A9%E6%B4%BB%E8%99%9F%E6%95%99%E6%A1%88%E8%A6%8F%E5%8A%83_%E6%9E%B6%E6%A7%8B_1015.jpg"><img style="width:703.9815063476562px" src="%E5%BE%A9%E6%B4%BB%E8%99%9F%E6%95%99%E6%A1%88%E8%A6%8F%E5%8A%83_%E6%9E%B6%E6%A7%8B_1015.jpg"/></a></figure><h1 id="3f9220e6-7311-80ba-bb56-c0994455aa4f" class="" dir="auto">檔案清單</h1><hr id="3f9220e6-7311-80e0-b2ad-c8a83f3535d0" dir="auto"/><p id="414220e6-7311-80bd-bb82-d1e42fa1f7af" class="" dir="auto"><strong>附件</strong></p><table id="414220e6-7311-80b4-b2a4-f3a77ab92356" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="414220e6-7311-80cf-b8ba-ce7cb09b893b" dir="ltr"><th id="TnvY" class="simple-table-header-color simple-table-header" style="width:172.65045166015625px"><strong>使用時機</strong></th><th id="ZNE{" class="simple-table-header-color simple-table-header" style="width:294.6458435058594px"><strong>項目</strong></th><th id="i:LW" class="simple-table-header-color simple-table-header" style="width:107.98674011230469px"><strong>檔案類型</strong></th></tr></thead><tbody><tr id="414220e6-7311-8035-9c02-d24e7d05bdf3" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">活動籌備</td><td id="ZNE{" class="" style="width:294.6458435058594px">主要任務人力配置表</td><td id="i:LW" class="" style="width:107.98674011230469px">Word</td></tr><tr id="414220e6-7311-8087-b1dd-c89a73cb339c" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">活動邀請</td><td id="ZNE{" class="" style="width:294.6458435058594px">太空寶貝邀請卡底圖（發line群用）</td><td id="i:LW" class="" style="width:107.98674011230469px">JPG/PNG</td></tr><tr id="414220e6-7311-8074-8fb9-c4832dafc18d" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">早鳥遊戲</td><td id="ZNE{" class="" style="width:294.6458435058594px">「加速隧道」標示</td><td id="i:LW" class="" style="width:107.98674011230469px">PDF</td></tr><tr id="414220e6-7311-80e1-9123-d2848114b129" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">開場及團體規則建立</td><td id="ZNE{" class="" style="width:294.6458435058594px">太空船守則</td><td id="i:LW" class="" style="width:107.98674011230469px">PPT</td></tr><tr id="414220e6-7311-800a-a063-f0d983323d5e" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">暖身遊戲</td><td id="ZNE{" class="" style="width:294.6458435058594px">「主動力引擎」標示</td><td id="i:LW" class="" style="width:107.98674011230469px">PDF</td></tr><tr id="414220e6-7311-8069-b778-db115b90261e" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">沉浸式闖關1</td><td id="ZNE{" class="" style="width:294.6458435058594px">「找出座標」題目 (要有紅寶)</td><td id="i:LW" class="" style="width:107.98674011230469px">PPT</td></tr><tr id="414220e6-7311-80a4-be97-f94f70a62677" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">沉浸式闖關3</td><td id="ZNE{" class="" style="width:294.6458435058594px">「鼓勵話語」拼圖 (分別使用不同顏色底圖)</td><td id="i:LW" class="" style="width:107.98674011230469px">PDF</td></tr><tr id="414220e6-7311-80f1-bb2d-d01fc289df46" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">介紹復活節 &amp; 宣傳兒主</td><td id="ZNE{" class="" style="width:294.6458435058594px">耶穌名牌</td><td id="i:LW" class="" style="width:107.98674011230469px">PDF</td></tr><tr id="414220e6-7311-80bf-973a-c5711898ab3d" dir="ltr"><td id="TnvY" class="" style="width:172.65045166015625px">介紹復活節 &amp; 宣傳兒主</td><td id="ZNE{" class="" style="width:294.6458435058594px">復活節信息內容</td><td id="i:LW" class="" style="width:107.98674011230469px">PPT</td></tr></tbody></table><figure id="421220e6-7311-80bb-ac45-ca2da05c4872" class="link-to-page"><a href="https://app.notion.com/p/11-27-29-421220e6731180bbac45ca2da05c4872?pvs=21" data-notion-page-id="421220e6-7311-80bb-ac45-ca2da05c4872" data-notion-space-id="a70220e6-7311-812d-870e-0003c1447cf9">11/27&amp;29 教學影片素材拍攝細項</a></figure><h1 id="3fa220e6-7311-8044-b6fa-dd66f8110b92" class="" dir="auto">復活號教案說明</h1><hr id="3c8220e6-7311-80f9-9d74-cb85f5e27f66" dir="auto"/><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3c8220e6-7311-8006-84c3-d54743a4599a" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h2 id="3c8220e6-7311-8031-b344-cefb86431367" class="" dir="auto">用一場太空冒險，帶社區孩子走進教會</h2><ul id="3c9220e6-7311-80f7-b31e-e2854f35bdc4" class="bulleted-list" dir="auto"><li style="list-style-type:disc">學生人數：6～20人</li></ul><ul id="3c9220e6-7311-8012-a5e7-d3f7baf29bc4" class="bulleted-list" dir="auto"><li style="list-style-type:disc">年齡層：幼兒園～小學四年級（教會可自行另作調整）</li></ul><ul id="3c9220e6-7311-807d-b397-e5bf065390dd" class="bulleted-list" dir="auto"><li style="list-style-type:disc">活動時間：約 2 小時，可另外擴充為 3 小時</li></ul><ul id="3c9220e6-7311-801d-a7ea-d104b9e1f78a" class="bulleted-list" dir="auto"><li style="list-style-type:disc">空間需求：可以播放影片的座位區，以及遊戲活動區（可以在同一個空間，不同區域）</li></ul><h4 id="3c9220e6-7311-801c-9b50-e4528885a60e" class="" dir="auto">特色</h4><ul id="3c9220e6-7311-800b-a3ad-c824aba049a7" class="bulleted-list" dir="auto"><li style="list-style-type:disc">低準備：3 位主責老師即可舉辦，活動道具好取得，並附上可修改PPT。</li></ul><ul id="3c9220e6-7311-808f-9503-de22caf8cc90" class="bulleted-list" dir="auto"><li style="list-style-type:disc">高外展：活動設計適合第一次來教會的孩子，可以讓主日學學生邀請同學參加。</li></ul></div></aside><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3c8220e6-7311-8080-a196-d09b3e6b3ee7" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h2 id="3c8220e6-7311-800c-82b6-e39d73569e62" class="" dir="auto">為什麼設計「復活號」？</h2><p id="3c9220e6-7311-80b6-a89c-f745bab9ad83" class="" dir="auto">很多教會想走進社區，卻不知道該從哪裡開始。</p><p id="3c9220e6-7311-801e-a007-f3ef6010963e" class="" dir="auto">「復活號」希望讓教會不必從零開始設計，只需要邀請孩子、準備空間與同工，就能帶孩子完成一趟特別的復活節旅程。</p><p id="3c9220e6-7311-80e3-af6a-d2f5bdbfe376" class="" dir="auto"><strong>你不需要是一間很大的教會，也不需要準備一場很複雜的活動。</strong></p></div></aside><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3c9220e6-7311-8046-bf9d-c782f7183f9f" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h2 id="3c9220e6-7311-803e-a0d9-d6c87b4ba3de" class="" dir="auto">這套教案適合你嗎？</h2><ul id="3c9220e6-7311-80db-a9cf-cc34045a890f" class="bulleted-list" dir="auto"><li style="list-style-type:disc">想邀請社區孩子第一次來教會</li></ul><ul id="3c9220e6-7311-80a4-9f9c-f790cedffcd7" class="bulleted-list" dir="auto"><li style="list-style-type:disc">想舉辦復活節外展活動</li></ul><ul id="3c9220e6-7311-808b-b459-d2806375a83e" class="bulleted-list" dir="auto"><li style="list-style-type:disc">教會人力有限</li></ul><ul id="3c9220e6-7311-80fe-a001-effc2986a3b5" class="bulleted-list" dir="auto"><li style="list-style-type:disc">不想要大量場地布置</li></ul><ul id="3c9220e6-7311-801e-a8ec-e6febe6aa3cb" class="bulleted-list" dir="auto"><li style="list-style-type:disc">希望活動「好玩」但仍然能傳遞復活節信息</li></ul></div></aside><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3c9220e6-7311-80a3-bcf5-db738311b1ce" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h2 id="3c9220e6-7311-80dc-b565-f9358f311360" class="" dir="auto">活動總覽及說明</h2><table id="3c9220e6-7311-8012-93b2-c03ea30e8e97" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3c9220e6-7311-80a3-b310-c2ed6955611f" dir="ltr"><th id="ZX:B" class="simple-table-header-color simple-table-header" style="width:92.65625px"><strong>時間</strong></th><th id="TLOv" class="simple-table-header-color simple-table-header" style="width:165.65625px"></th><th id="L&lt;Uy" class="simple-table-header-color simple-table-header" style="width:351px"><strong>說明</strong></th></tr></thead><tbody><tr id="3c9220e6-7311-808d-8d52-e46895fcc426" dir="ltr"><td id="ZX:B" class="" style="width:92.65625px">30 mins</td><td id="TLOv" class="" style="width:165.65625px">報到時間與早鳥遊戲</td><td id="L&lt;Uy" class="" style="width:351px">早鳥遊戲設計為隨到隨加入，學生報到完成後即可加入遊戲，讓早到的學生不會坐等活動開始。<br/>【早鳥遊戲替代方案】吃點心、玩玩具。</td></tr><tr id="3c9220e6-7311-80f5-b57f-ca6e2730aa9d" dir="ltr"><td id="ZX:B" class="" style="width:92.65625px">10 mins</td><td id="TLOv" class="" style="width:165.65625px">開場及團體規則建立</td><td id="L&lt;Uy" class="" style="width:351px">在活動開始前先建立團體規則，老師之後較容易維持團體秩序。<br/>【擴充方案】教會也可自行加入詩歌、唱跳時間，但建議避免選用太過宗教的詩歌，使學生產生防衛感。</td></tr><tr id="3c9220e6-7311-803f-8acd-ef420a50b362" dir="ltr"><td id="ZX:B" class="" style="width:92.65625px">15-20 mins</td><td id="TLOv" class="" style="width:165.65625px">暖身遊戲</td><td id="L&lt;Uy" class="" style="width:351px">使用小朋友熱愛的氣球遊戲，幫助學生破冰。</td></tr><tr id="3c9220e6-7311-80d5-b2eb-fd3693725399" dir="ltr"><td id="ZX:B" class="" style="width:92.65625px">60 mins</td><td id="TLOv" class="" style="width:165.65625px">沉浸式闖關</td><td id="L&lt;Uy" class="" style="width:351px">動畫影片、闖關遊戲穿插進行。不只遊戲刺激好玩，精彩的動畫率先鋪陳之後的復活節信息。</td></tr><tr id="3c9220e6-7311-807b-bd22-caae9e341a4a" dir="ltr"><td id="ZX:B" class="" style="width:92.65625px">25 mins</td><td id="TLOv" class="" style="width:165.65625px">介紹復活節 &amp; 宣傳兒主</td><td id="L&lt;Uy" class="" style="width:351px">互動式演說，搭配簡單戲劇，用深入淺出的方式來傳講耶穌復活的重要信息。並提供學生進一步認識信仰、參與教會的行動方案。</td></tr><tr id="3c9220e6-7311-80d8-9ff6-f08097f92003" dir="ltr"><td id="ZX:B" class="" style="width:92.65625px">40-60 mins</td><td id="TLOv" class="" style="width:165.65625px">【擴充活動】分班手作</td><td id="L&lt;Uy" class="" style="width:351px">【替代方案】音樂、烘培、花藝、攝影或其它教會同工本身有專長的項目。</td></tr><tr id="3fa220e6-7311-8014-b32c-c13c19191dd9" dir="ltr"><td id="ZX:B" class="" style="width:92.65625px">30 mins</td><td id="TLOv" class="" style="width:165.65625px">家長接回小孩</td><td id="L&lt;Uy" class="" style="width:351px">可以讓學生吃點心、玩玩具。</td></tr></tbody></table></div></aside><h1 id="3c8220e6-7311-80c9-9f3a-d077b6692a39" class="" dir="auto">活動總召籌備指南</h1><hr id="3c8220e6-7311-80c2-a49c-f766ca6ea878" dir="auto"/><h2 id="3f9220e6-7311-8013-929b-d49b9e0c92ed" class="" dir="auto">活動前</h2><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3f9220e6-7311-8033-95c1-f5f48453be7c" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h3 id="3f9220e6-7311-80c2-8e38-e6c769c3b1d4" class="" dir="auto">活動前 1-2 個月｜決定活動方向及時間</h3><ul id="3f9220e6-7311-800a-9859-fd0b684c5943" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>確認活動日期、時間</strong>：建議避開鄰近幼兒園及國小已排定的重要活動時間。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-80a5-95b5-fbc0de04ac45" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>確認場地</strong>：報到區、影片座位區、遊戲活動區、手作分班教室等，事先確認活動當天教會是否有其他活動需要使用場地。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-8068-8fef-f707d860b5b8" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>招募同工與分工</strong>：主責老師至少3人，確認每個人負責的工作。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-807c-9a3c-e34bf1941a68" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>決定活動內容</strong>：活動教案是否要調整，是否要包含分班手作及手作內容。</span><div class="indented"></div></li></ul><ul id="414220e6-7311-8091-9afc-e876294694f9" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>確認手作師資及準備教材</strong>：手作課程準備期通常較長，建議提早開始準備。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-804c-b8a7-d3103a445f74" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>設定招生範圍及報名方式</strong>：學生人數上下限、年齡範圍、是否收費、報名方式等。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-80a6-9286-f30baf0cef25" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>宣傳與邀請</strong>：決定宣傳管道（如兒主學生邀請同學朋友、社區張貼海報），製作宣傳品，並開始宣傳及邀請。</span><div class="indented"></div></li></ul></div></aside><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3fa220e6-7311-80cb-9744-f3c587a332e0" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h3 id="3f9220e6-7311-8002-b35f-e12a42d119df" class="" dir="auto">活動前 2-3 週｜確認人力與流程</h3><ul id="3f9220e6-7311-8079-a93f-d36c744c1369" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>確認報名人數與年齡</strong>：確認是否有特殊照顧需求，並按照學生年齡分布及人數，調整活動難度及進行方式。若學生人數較多，需招募額外同工輔助活動進行。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-8093-8fa8-d630ddb7d3ca" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>任務分工</strong>：包含活動前準備工作、活動當天任務分工（可參考<mark class="highlight-red" data-notion-highlight="red"><strong>主要任務人力配置表</strong></mark><mark class="highlight-default" data-notion-highlight="default">）、活動後跟進追蹤</mark>。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-8097-b0e1-e42f34eece52" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>準備教材與點心</strong>：依教案清單準備氣球、遊戲道具、手作材料等，若有安排點心時間也需先行購買。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-8023-8205-cb99d06288a7" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>調整PPT內容</strong>：按照報名學生狀況調整PPT內容，並放上教會兒主資訊。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-8047-a0ea-e61ed81ad347" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>安排遊戲試玩及信息試講</strong>：試玩較沒把握的遊戲，演練信息搭配戲劇，以及試作分班手作等。</span><div class="indented"></div></li></ul></div></aside><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3fa220e6-7311-8097-b9fd-f813b96d6add" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h3 id="3f9220e6-7311-8042-9d8d-fd6bdd96ce1c" class="" dir="auto">活動前 1 週｜行前會議與活動提醒</h3><ul id="3f9220e6-7311-8005-9c13-f4f61d1a729f" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>召開簡短行前會議</strong>：帶大家走過一次完整流程，一起為活動與學生禱告。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-80e6-aa1e-e76c5a63edd0" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>測試影片與設備</strong>：確認投影、音響、網路及備用播放方式。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-8005-83e0-c56621b4146f" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>檢查遊戲物資</strong>：依關卡分袋或分箱，標示用途。</span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-8061-9948-df2c6dcf9696" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>提醒已報名家長</strong>：再次確認時間、地點、交通及接送資訊。</span><div class="indented"></div></li></ul></div></aside><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3fa220e6-7311-8040-8be4-c4443ef74b7f" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h3 id="3f9220e6-7311-8024-baa5-cd75db4ef77c" class="" dir="auto">活動前 1 天｜最後檢查</h3><ul id="3f9220e6-7311-8061-b957-ee31a774ec1c" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>準備報到名單</strong></span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-80b4-a35c-f5328267a205" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>清點物資</strong></span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-8011-a2c8-cb11fb093e5c" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>測試投影音響設備</strong></span><div class="indented"></div></li></ul><ul id="3f9220e6-7311-8078-bad7-ec466b9fbaba" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>確認場地布置、清除危險物品</strong></span><div class="indented"></div></li></ul></div></aside><h2 id="3f9220e6-7311-802a-b02a-caf0168eb8b4" class="" dir="auto">活動中</h2><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3fa220e6-7311-805f-8d32-e54c9015e66a" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h3 id="3fa220e6-7311-802f-a5b4-d47012241795" class="" dir="auto">確保學生被照顧 &amp; 活動流程進行</h3><ul id="3fa220e6-7311-8010-a239-dfe0e65798a6" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>提早到場</strong>：確認場地、設備、同工及物資就緒。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-8036-bd94-ff137b117e8c" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>掌握時間</strong>：提醒各環節負責人，避免前面拖延影響後續。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-80f5-951e-feef0dce1c1a" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>維持流程彈性</strong>：若時間不足，優先保留復活節信息，其他活動可視情況縮短或取消。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-80d7-9326-c2097a04a3d7" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>照顧孩子安全</strong>：留意走動、遊戲碰撞，以及學生情緒與身體是否不適。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-80f3-96c1-dce830f93da0" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>照顧第一次來的孩子</strong>：避免孩子落單，安排同工主動陪伴。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-8067-bebb-f83c98e104ed" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>確實交接孩子</strong>：依教會安排確認接送者後再讓孩子離開。</span><div class="indented"></div></li></ul><ul id="3fa220e6-7311-802d-9679-f50bab66b8d1" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>活動結束後</strong>：清點器材及整理場地，並感謝同工的付出。</span><div class="indented"></div></li></ul></div></aside><h2 id="3f9220e6-7311-807d-be08-c23bc99bcf68" class="" dir="auto">活動後</h2><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="/icons/clover_green.svg" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3c9220e6-7311-8040-8124-e794f4ff1a54" dir="ltr"><div style="font-size:1.5em"><img class="icon notion-static-icon" src="https://app.notion.com/icons/clover_green.svg"/></div><div style="width:100%"><h3 id="3c9220e6-7311-80fc-86ea-d0b5fc996670" class="" dir="auto">跟進追蹤 &amp; 與家長維持關係</h3><ul id="3c9220e6-7311-8052-ac5c-cc7da4e8f84b" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>活動回顧</strong>：傳送活動照片、詢問學生參與活動的感想。</span><div class="indented"></div></li></ul><ul id="3c9220e6-7311-8016-9199-eab46e64e355" class="to-do-list" dir="auto"><li><input type="checkbox" class="checkbox checkbox-off" disabled=""/> <span class="to-do-children-unchecked"><strong>邀請再次參與</strong>：介紹兒童主日學、下一次活動或適合家庭的聚會。</span><div class="indented"></div></li></ul></div></aside><h2 id="3fa220e6-7311-8092-abb6-eb275946252d" class="" dir="auto">主要任務人力配置表</h2><p id="3fa220e6-7311-805e-aca9-cdbb9fdee039" class="" dir="auto">以下列出各時段的主要任務，請填入各任務負責的老師姓名，人力有限時一人可負責多項。</p><table id="3fa220e6-7311-804e-91fe-f73d3558b25b" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3fa220e6-7311-80fd-b59b-d759c26292b3" dir="ltr"><th id="uSBT" class="simple-table-header-color simple-table-header" style="width:172.6597137451172px"></th><th id="Y&gt;R}" class="simple-table-header-color simple-table-header" style="width:139.65740966796875px">主持遊戲進行</th><th id="gOx[" class="simple-table-header-color simple-table-header" style="width:153.64352416992188px">報到與家長接待</th><th id="xKl|" class="simple-table-header-color simple-table-header" style="width:258.3356628417969px">帶領報到完成的學生加入遊戲</th></tr></thead><tbody><tr id="3fa220e6-7311-80cd-9d18-e433a7577dfa" dir="ltr"><td id="uSBT" class="" style="width:172.6597137451172px">報到時間與早鳥遊戲</td><td id="Y&gt;R}" class="" style="width:139.65740966796875px"></td><td id="gOx[" class="" style="width:153.64352416992188px"></td><td id="xKl|" class="" style="width:258.3356628417969px"></td></tr></tbody></table><table id="3fa220e6-7311-80b7-b5bf-d8fd16960593" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3fa220e6-7311-801e-bf46-f9931acc486a" dir="ltr"><th id="uSBT" class="simple-table-header-color simple-table-header" style="width:172.6597137451172px"></th><th id="Y&gt;R}" class="simple-table-header-color simple-table-header" style="width:139.65740966796875px">主持活動進行</th><th id="gOx[" class="simple-table-header-color simple-table-header" style="width:152.64816284179688px">投影片及影片播放</th><th id="xKl|" class="simple-table-header-color simple-table-header" style="width:261.3379669189453px">遊戲場地及道具設置、協助活動進行</th></tr></thead><tbody><tr id="3fa220e6-7311-8012-8ed4-cacdf757653a" dir="ltr"><td id="uSBT" class="" style="width:172.6597137451172px">開場及團體規則建立</td><td id="Y&gt;R}" class="" style="width:139.65740966796875px"></td><td id="gOx[" class="" style="width:152.64816284179688px"></td><td id="xKl|" class="" style="width:261.3379669189453px"></td></tr><tr id="3fa220e6-7311-800f-8492-f91a62baa5cd" dir="ltr"><td id="uSBT" class="" style="width:172.6597137451172px">暖身遊戲</td><td id="Y&gt;R}" class="" style="width:139.65740966796875px"></td><td id="gOx[" class="" style="width:152.64816284179688px"></td><td id="xKl|" class="" style="width:261.3379669189453px"></td></tr><tr id="3fa220e6-7311-8064-b258-f541e9604563" dir="ltr"><td id="uSBT" class="" style="width:172.6597137451172px">沉浸式闖關</td><td id="Y&gt;R}" class="" style="width:139.65740966796875px"></td><td id="gOx[" class="" style="width:152.64816284179688px"></td><td id="xKl|" class="" style="width:261.3379669189453px"></td></tr></tbody></table><table id="3fa220e6-7311-80b5-b005-d8069db60ed1" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3fa220e6-7311-800d-af37-e056f9f672b0" dir="ltr"><th id="uSBT" class="simple-table-header-color simple-table-header" style="width:172.6597137451172px"></th><th id="Y&gt;R}" class="simple-table-header-color simple-table-header" style="width:139.65740966796875px">主講人</th><th id="gOx[" class="simple-table-header-color simple-table-header" style="width:151.64816284179688px">投影片播放</th><th id="xKl|" class="simple-table-header-color simple-table-header" style="width:134.32408142089844px">短劇（飾演A）</th><th id="XA}b" class="simple-table-header-color simple-table-header" style="width:126.98843383789062px">短劇（飾演B）</th></tr></thead><tbody><tr id="3fa220e6-7311-800d-992d-deb6e68b8a6d" dir="ltr"><td id="uSBT" class="" style="width:172.6597137451172px">介紹復活節 &amp; 宣傳兒主</td><td id="Y&gt;R}" class="" style="width:139.65740966796875px"></td><td id="gOx[" class="" style="width:151.64816284179688px"></td><td id="xKl|" class="" style="width:134.32408142089844px"></td><td id="XA}b" class="" style="width:126.98843383789062px"></td></tr></tbody></table><table id="3fa220e6-7311-8097-837b-dc717f09198c" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3fa220e6-7311-805e-8a61-c4b91bd927e7" dir="ltr"><th id="uSBT" class="simple-table-header-color simple-table-header" style="width:172.6597137451172px"></th><th id="Y&gt;R}" class="simple-table-header-color simple-table-header" style="width:139.65740966796875px">手作主帶者</th><th id="gOx[" class="simple-table-header-color simple-table-header" style="width:151.64816284179688px">手作協助者</th></tr></thead><tbody><tr id="3fa220e6-7311-803d-a931-cb3e4f1464f0" dir="ltr"><td id="uSBT" class="" style="width:172.6597137451172px">分班手作1</td><td id="Y&gt;R}" class="" style="width:139.65740966796875px"></td><td id="gOx[" class="" style="width:151.64816284179688px"></td></tr><tr id="3fa220e6-7311-80ff-8cb7-e375723c534f" dir="ltr"><td id="uSBT" class="" style="width:172.6597137451172px">分班手作2</td><td id="Y&gt;R}" class="" style="width:139.65740966796875px"></td><td id="gOx[" class="" style="width:151.64816284179688px"></td></tr></tbody></table><h1 id="414220e6-7311-8026-8351-c882852e233a" class="" dir="auto">教案實作指南</h1><hr id="414220e6-7311-8055-92e3-d422e966c493" dir="auto"/><h2 id="3c8220e6-7311-8079-892e-d2a2b287e2af" class="" dir="auto">早鳥遊戲：《能源球預備》</h2><blockquote id="3c8220e6-7311-80e7-b3bc-e21f3a645657" class="" dir="auto"><strong>預計時間</strong>：30分鐘</blockquote><blockquote id="3de220e6-7311-80ee-9222-e6d513d504b3" class="" dir="auto"><strong>場地：</strong>報到區、遊戲活動區</blockquote><blockquote id="3e2220e6-7311-806a-9768-cd49c07f45a8" class="" dir="auto"><strong>老師人數及任務</strong>：1+2位<ul id="3e2220e6-7311-80ca-8090-d572c88f909a" class="bulleted-list" dir="auto"><li style="list-style-type:disc">主帶領老師：1位，帶領陸續報到的孩子進行活動，幫助他們熟悉老師與環境。</li></ul><ul id="3e2220e6-7311-809c-8939-ed33ef53d1fd" class="bulleted-list" dir="auto"><li style="list-style-type:disc">輔助老師：2位，引導陸續報到的學生加入活動，幫氣球打結；預備小點心，讓已完成任務的小朋友可以享用。</li></ul></blockquote><table id="809ebf1f-79e5-416b-b0a6-4463fb20a1e2" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="97eb4d57-4947-4b86-a4be-1ad1c804090f" dir="ltr"><th id="j[}z" class="simple-table-header-color simple-table-header"><strong>需要的教具</strong></th><th id="@y=S" class="simple-table-header-color simple-table-header" style="width:103.90000915527344px"><strong>數量</strong></th><th id="Dbx?" class="simple-table-header-color simple-table-header" style="width:387px"><strong>說明／替代品</strong></th></tr></thead><tbody><tr id="ba6f5401-02ff-4e62-85d2-26b8e86ec367" dir="ltr"><td id="j[}z" class="">小氣球</td><td id="@y=S" class="" style="width:103.90000915527344px">20-30顆。</td><td id="Dbx?" class="" style="width:387px">5吋左右。</td></tr><tr id="957132a1-6a56-4c45-90fc-7f42b48a9d57" dir="ltr"><td id="j[}z" class="">打氣筒</td><td id="@y=S" class="" style="width:103.90000915527344px">2-3支。</td><td id="Dbx?" class="" style="width:387px"></td></tr><tr id="38358916-fd6e-44d0-bbc9-a04d2e2fdcc9" dir="ltr"><td id="j[}z" class="">大紙箱</td><td id="@y=S" class="" style="width:103.90000915527344px">1個。</td><td id="Dbx?" class="" style="width:387px">上貼「加速隧道」字樣，設置時將上下蓋口都打開，放置地面時呈現隧道狀態。</td></tr><tr id="83edeced-3195-4cc9-9fd8-9b3e9044f27b" dir="ltr"><td id="j[}z" class="">切開的紙箱</td><td id="@y=S" class="" style="width:103.90000915527344px">2個。</td><td id="Dbx?" class="" style="width:387px">將一側切開，使其攤開呈長條型，於隧道後方搭配椅子圍成船艙區，擋住椅子底下的空隙不讓球滾出去。<br/>可用巧拼代替。</td></tr><tr id="6724e079-f2a7-4542-b55e-81248409350b" dir="ltr"><td id="j[}z" class="">扇子</td><td id="@y=S" class="" style="width:103.90000915527344px">一人1把。</td><td id="Dbx?" class="" style="width:387px">可多預備，讓每一位小朋友都有扇子可以使用。<br/>可用巧拼或紙箱板代替。</td></tr><tr id="4411f016-877a-4cef-858d-b06a7d80571d" dir="ltr"><td id="j[}z" class="">點心</td><td id="@y=S" class="" style="width:103.90000915527344px">些許。</td><td id="Dbx?" class="" style="width:387px">備用，可有可無。</td></tr></tbody></table><h3 id="3c8220e6-7311-80fd-9a83-eba02babfb80" class="" dir="auto">活動流程</h3><p id="3dd220e6-7311-8026-b7ec-d23e179515bd" class="" dir="auto"><strong>情境台詞（</strong>播放歡樂音樂）</p><p id="3dd220e6-7311-8041-aca8-ed55765209ef" class="" dir="auto">「哈囉小朋友，歡迎來你們到『ＸＸ太空基地』（ＸＸ可以替換為教會或單位的名稱），在接下來的時間裡，我們都是太空基地的一分子，為了能更享受這趟旅程，過程中需要各位的協助！而現在正好有一項專屬於你們的『飛行前哨任務』，需要大家一起幫忙。</p><p id="3dd220e6-7311-8096-b6f4-d590f27c2328" class="" dir="auto">「這個太空基地有很多太空船，你們眼前就有一架（老師指著前方紙箱圍起來的區域）！現在要請小朋友們協助，使用充能筒（打氣筒），將能源充進能源球（氣球）中！現在，讓我們一起開始吧！」（進行<strong>階段一</strong>）</p><p id="3de220e6-7311-80db-a5cf-f3bed7070e9d" class="" dir="auto"><strong>遊戲步驟</strong></p><p id="3c8220e6-7311-8077-845f-f7d7aee14fa3" class="" dir="auto"><strong>【階段一：能源預備】（10min）</strong></p><p id="3dd220e6-7311-80f7-9c16-daf4882220bb" class="" dir="auto">「能源球都預備好了，現在我們一起使用能源扇，將能源球送進船艙！」（進行<strong>階段二</strong>） </p><ol type="1" id="3dd220e6-7311-8031-8c44-dad781c88c48" class="numbered-list" start="1" dir="auto"><li>邀請已經報到的小朋友協助，用打氣筒將小氣球充氣，預備大約20-30顆的「能源球」。</li></ol><ol type="1" id="3e2220e6-7311-80d3-80cd-e1b583686fcf" class="numbered-list" start="2" dir="auto"><li>老師將充好的氣球收起備用。</li></ol><p id="3dd220e6-7311-8062-962e-c46562585d48" class="" dir="auto"><strong>【階段二：裝載能源】（15min）</strong></p><ol type="1" id="3dd220e6-7311-802e-8317-c8ab4fc91684" class="numbered-list" start="1" dir="auto"><li>場地設置：將貼有「加速隧道」字樣的紙箱放置在場地前方，隧道後方設置船艙區（用椅子搭配紙箱圍起），能源球則散落在場地中間各處。</li></ol><ol type="1" id="3e2220e6-7311-80d5-9c7d-c7ef62ffc92e" class="numbered-list" start="2" dir="auto"><li>讓所有小朋友站在場地後方起點處，一人拿一隻扇子（能源扇）。</li></ol><ol type="1" id="3e2220e6-7311-80cd-8b37-c258f44102cb" class="numbered-list" start="3" dir="auto"><li>出發後，小朋友只能使用扇子，將散落各處的能源球搧進加速隧道中、進入船艙區。</li></ol><ol type="1" id="3e2220e6-7311-801e-a6f8-d37d8ef04484" class="numbered-list" start="4" dir="auto"><li>規則限制：不可以用手拿球或拍球。</li></ol><p id="3dd220e6-7311-802c-a276-d50de64106a5" class="" dir="auto"><strong>【注意事項】</strong></p><ol type="1" id="3dd220e6-7311-8084-8088-c6c3f37cbc19" class="numbered-list" start="1" dir="auto"><li>氣球不需充到太飽，避免充爆。</li></ol><ol type="1" id="3dd220e6-7311-80a7-a59d-e1968efb73d2" class="numbered-list" start="2" dir="auto"><li>活動過程中，可隨時加入剛報到的小朋友：時間足夠，可讓他們充一兩顆氣球體驗；若時間不足，則可直接進入搧氣球環節。</li></ol><ol type="1" id="3dd220e6-7311-8048-86bf-da9d72c89832" class="numbered-list" start="3" dir="auto"><li>若有小朋友早早完成，可引導至座位上享用小點心。（可有可無）</li></ol><h3 id="3c8220e6-7311-80bb-9adb-c8eef01c1084" class="" dir="auto">活動結語</h3><p id="3c8220e6-7311-80ca-82b8-cf8d5b2dfa32" class="" dir="auto">「謝謝每一位的協助，太空船的能源球已裝載完畢！各位小朋友，準備好展開我們的太空冒險了嗎？我們一起出發！｣</p><p id="40e220e6-7311-8077-a110-fe57d4b2144c" class="" dir="auto">（老師帶領小朋友前往座位區，進行【默契建立】；或是先安排詩歌歡唱作為活動開場，再進行【默契建立】環節。）</p><h2 id="3dd220e6-7311-80ff-898d-c0c4904c102c" class="" dir="auto">默契建立：《太空船守則》</h2><blockquote id="3dd220e6-7311-802a-839b-c42646e5114a" class="" dir="auto"><strong>預計時間</strong>：10分鐘</blockquote><blockquote id="3de220e6-7311-8068-9465-f1e388d72c1a" class="" dir="auto"><strong>場地：</strong>按前後活動需求可在座位區或遊戲區。（如：有安排詩歌，就可直接留在座位區。）</blockquote><blockquote id="40d220e6-7311-8070-8954-c780674563ab" class="" dir="auto"><strong>道具預備</strong>：<ul id="40d220e6-7311-80c1-a1f7-c91629ceb2e1" class="bulleted-list" dir="auto"><li style="list-style-type:disc">《太空船守則》PPT<figure id="3f9220e6-7311-802f-9b8c-faefa695bf8a" dir="ltr"><div class="source"><a href="%E5%A4%AA%E7%A9%BA%E8%88%B9%E5%AE%88%E5%89%871110.pdf" data-notion-file="%E5%A4%AA%E7%A9%BA%E8%88%B9%E5%AE%88%E5%89%871110.pdf" data-notion-file-alias="太空船守則1110.pdf">太空船守則1110.pdf</a></div></figure></li></ul><ul id="40d220e6-7311-805b-936c-de5b09d9de95" class="bulleted-list" dir="auto"><li style="list-style-type:disc">鏡子</li></ul><ul id="40d220e6-7311-80c3-862b-eca408918ade" class="bulleted-list" dir="auto"><li style="list-style-type:disc">手電筒</li></ul></blockquote><blockquote id="3fa220e6-7311-801b-9e30-da3a5fa388ba" class="" dir="auto"><strong>老師人數及任務</strong>：1位<ul id="3fa220e6-7311-800e-bef0-fe6653d7b2ab" class="bulleted-list" dir="auto"><li style="list-style-type:disc">主帶領老師：1位，與學生建立課堂常規。</li></ul></blockquote><blockquote id="3dd220e6-7311-80dc-9da0-e6252c5d6401" class="" dir="auto"><strong>目標：</strong>透過情境式口令，建立課堂常規，使學生在問答間能迅速專注、並維持課堂秩序。</blockquote><h3 id="3f9220e6-7311-8070-850d-dea25d84f7bd" class="" dir="auto">活動流程</h3><p id="3dd220e6-7311-801c-9571-ebd884b32a6a" class="" dir="auto"><strong>情境台詞</strong></p><p id="40d220e6-7311-8036-9c73-d1fd30379baa" class="" dir="auto">「再一次歡迎各位來到『ＸＸ太空基地』（ＸＸ可以替換為教會或單位的名稱），也感謝剛才幫忙裝載能源球的太空人。今天我們就要搭乘太空船進行繞月之旅囉！我們要搭乘的太空船的名字叫做『伊斯特號』。待會我們就會搭乘『伊斯特號』前往月球，繞行月球一圈之後再返回地球。」</p><p id="40d220e6-7311-8081-9ba5-ef9f3eb99c3b" class="" dir="auto">「想先知道大家對於我們今天要去的月球有多少了解。」（進行<strong>階段一</strong>）</p><p id="40d220e6-7311-80f6-9cbb-df16ed4923fc" class="" dir="auto">「另外，為了確保大家都能玩得開心、玩得安全，在登上太空船之前，有幾件事項要請太空人們遵守。」（進行<strong>階段二</strong>） </p><p id="40d220e6-7311-80aa-80ae-dbd6dfeab684" class="" dir="auto"><strong>步驟說明</strong></p><p id="40d220e6-7311-80da-a1be-cfec39ade4db" class="" dir="auto"><strong>【階段一：認識月球】（3分鐘）</strong></p><ol type="1" id="40d220e6-7311-80c2-94ee-ff2747ebc83c" class="numbered-list" start="1" dir="auto"><li><strong>講到月亮，你會想到什麼？<br/></strong>與學生互動，並感謝所有的分享。</li></ol><ol type="1" id="40d220e6-7311-8099-a776-f665083c5ec5" class="numbered-list" start="2" dir="auto"><li><strong>月球是什麼顏色？</strong><br/>簡單描述月球不像地球有各式各樣的花草樹木，也沒有蟲魚鳥獸。月球像一顆岩石，顏色灰灰的，表面長期受到宇宙中隕石撞擊所以有許多坑洞。</li></ol><ol type="1" id="40d220e6-7311-8066-af75-d5efc6b6c337" class="numbered-list" start="3" dir="auto"><li><strong>為什麼月亮會發光？<br/></strong>請跟學生說明月球本身並不會發光，月光是月球反射了太陽光，就好像鏡子也不會發光，但是如果用手電筒照向鏡子，鏡子就會像發光一樣。請用鏡子跟手電筒示範「反射」。</li></ol><p id="40d220e6-7311-8036-8c76-e9f9e02934c3" class="" dir="auto"><strong>【階段二：建立課堂常規】（7分鐘）</strong></p><ol type="1" id="3dd220e6-7311-800a-b3ff-cba32f314606" class="numbered-list" start="1" dir="auto"><li><strong>保持訊號暢通：</strong>太空中充滿危險，我們會隨時將各種情況傳遞給每一位，因此當艦長呼叫太空人時，要請大家立刻回應：『收到！Over！』我們來測試無線電是否暢通！<br/><em>●</em><em><strong>操作指南：</strong></em><em>老師喊：</em><em><strong>「呼叫太空人，Over！」</strong></em><em>，請小朋友回應：</em><em><strong>「收到！Over！」</strong></em><em>，可多練習幾次，有時大聲有時小聲。<br/>（適用於遊戲說明前的精神喊話）</em></li></ol><ol type="1" id="3dd220e6-7311-80ca-a3e4-d72039d0c1ce" class="numbered-list" start="2" dir="auto"><li><strong>啟動安全模式</strong><strong>：</strong>在航行期間若遇到隕石或亂流，船艙會立刻進入「安全模式」，要請所有太空人立刻大喊『Safe！』，並且『雙手抱胸（繫上安全帶）全身定格不動』，我們來模擬測試一次。<br/><em>●</em><em><strong>操作指南：</strong></em><em>請小朋友先在原地隨意亂動，接著老師喊：</em><em><strong>「安全模式」</strong></em><em>，請小朋友回應：</em><em><strong>「Safe！」</strong></em><em>並且</em><em><strong>雙手抱胸保持安靜且靜止不動</strong></em><em>。老師喊：</em><em><strong>「安全模式解除」</strong></em><em>，小朋友即可將手放下。<br/>（適用於小朋友吵鬧時進行場控）</em></li></ol><ol type="1" id="3dd220e6-7311-80f7-8554-fca6dfb22c02" class="numbered-list" start="3" dir="auto"><li><strong>聽從艦長指揮：</strong>最後，伊斯特號除了使用能源球，也需要結合太空人的精神力，因此每當艦長發動引擎，就要請大家一起集中精神，你們每一個人都非常重要！所以，當艦長喊『太空引擎——』所有小朋友就要一起喊『Power~~~~~~』的時候，右手要握住引擎推進器（握拳放在腰部位置，power拉長音，手隨語速往前伸），往前推進開啟到最大時喊出『on！』（此時手握拳伸直朝前）。大家做得到嗎？我們來試試看！<br/><em>●</em><em><strong>操作指南：</strong></em><em>老師喊：</em><em><strong>「太空引擎——」</strong></em><em>小朋友回答並做動作：</em><em><strong>「Power~~~~~on！」</strong></em><em>握拳放在腰部位置，power拉長音，手隨語速往前直到伸直後喊 on。可多練習幾次。<br/>（適用於遊戲進行前的精神喊話）</em></li></ol><h3 id="3c8220e6-7311-8046-a220-d8ba7cd3b458" class="" dir="auto">活動結語</h3><p id="3dd220e6-7311-807d-8650-c56981eca8b7" class="" dir="auto">「很好，各位太空人都已經學會太空船守則了！現在我們要進行太空人的無重力訓練，練習如何在太空環境中活動！」</p><h2 id="3c8220e6-7311-8082-978f-df10187db606" class="" dir="auto">暖身遊戲：《無重力練習》</h2><blockquote id="3c8220e6-7311-80e6-ae7a-e47babaa6d53" class="" dir="auto"><strong>預計時間</strong>：15-20分鐘</blockquote><blockquote id="3de220e6-7311-8080-9d3e-ce4099de5c67" class="" dir="auto"><strong>場地：</strong>遊戲活動區</blockquote><blockquote id="3c9220e6-7311-801b-9b61-d770ed18b128" class="" dir="auto"><strong>老師人數及任務：</strong>1+1位<ul id="3dd220e6-7311-80be-a582-c3b3ac00895f" class="bulleted-list" dir="auto"><li style="list-style-type:disc">主帶領老師：1位，情境包裝、規則說明、默契口號帶領，以及活動計時與氣氛營造。</li></ul><ul id="3de220e6-7311-80be-996a-f55feb9b5de7" class="bulleted-list" dir="auto"><li style="list-style-type:disc">輔助老師：1位，協助各樣道具預備，指引小朋友的動線交接、排列等。</li></ul></blockquote><table id="475c8b3a-221a-4746-8434-e899ace44374" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="6903fe78-5895-4122-94bc-a05955afac4e" dir="ltr"><th id="qaR@" class="simple-table-header-color simple-table-header" style="width:106px"><strong>需要的教具</strong></th><th id=";rCm" class="simple-table-header-color simple-table-header" style="width:274px"><strong>數量</strong></th><th id="VHVp" class="simple-table-header-color simple-table-header" style="width:294.65000915527344px"><strong>說明／替代品</strong></th></tr></thead><tbody><tr id="cae83544-ad1b-470e-9c2e-067a9911b761" dir="ltr"><td id="qaR@" class="" style="width:106px">毛巾</td><td id=";rCm" class="" style="width:274px">按學生人數預備，兩人1條。</td><td id="VHVp" class="" style="width:294.65000915527344px">70公分左右的毛巾，也可用巧拼或椅墊代替。</td></tr><tr id="dc8d6c1d-8657-4797-866f-63538bca6e51" dir="ltr"><td id="qaR@" class="" style="width:106px">氣球</td><td id=";rCm" class="" style="width:274px">10吋大氣球8-10顆、早鳥遊戲的小氣球。</td><td id="VHVp" class="" style="width:294.65000915527344px"></td></tr><tr id="636da04a-0344-4dc5-a2f3-291e6059ef7d" dir="ltr"><td id="qaR@" class="" style="width:106px">大紙箱</td><td id=";rCm" class="" style="width:274px">1-2個，以8人一個紙箱為基準，按學生人數增加或減少紙箱數量。</td><td id="VHVp" class="" style="width:294.65000915527344px">上貼「主動力引擎」，紙箱四面下方切出通風小門（長寬約 15–20 公分，保留下方不切斷呈可往下翻開式門扇，打開時可平放桌面，關起時可防止氣球提前滾出）。</td></tr><tr id="baa2922a-2cad-42d9-92ab-6e8c9fe2cd1b" dir="ltr"><td id="qaR@" class="" style="width:106px">扇子</td><td id=";rCm" class="" style="width:274px">按學生人數預備，一人1把。</td><td id="VHVp" class="" style="width:294.65000915527344px">如扇子不夠，可以一個紙箱4把，讓學生輪流使用；或用巧拼或紙箱版代替。</td></tr><tr id="3fb220e6-7311-801a-a46b-ceace45ba02d" dir="ltr"><td id="qaR@" class="" style="width:106px">桌子</td><td id=";rCm" class="" style="width:274px">於階段二時放置大紙箱。</td><td id="VHVp" class="" style="width:294.65000915527344px">無椅背的凳子。</td></tr><tr id="3fb220e6-7311-8094-a5c6-da7774be7eae" dir="ltr"><td id="qaR@" class="" style="width:106px">計時器</td><td id=";rCm" class="" style="width:274px">計時用。</td><td id="VHVp" class="" style="width:294.65000915527344px"></td></tr></tbody></table><h3 id="3c8220e6-7311-80ac-ae63-c05bc5c9e3e5" class="" dir="auto">活動流程</h3><p id="3de220e6-7311-8021-aff1-c8e73b3a3261" class="" dir="auto"><strong>情境台詞</strong></p><p id="3dd220e6-7311-8084-a6e9-c27dbb188c99" class="" dir="auto">「在太空船發射之後，我們將進入太空中。大家知道在外太空和在地球上有什麼差別呢？（可讓小朋友回答）小朋友說的這些都很棒！外太空是無重力的！不論你多重，在太空中你都可以像氣球一樣飄起來！為了幫助大家在進入太空後可以很快適應失重狀態，我們要前往『無重力模擬訓練艙』，來體驗一下無重力的感受！」（引導學生前往遊戲活動區）</p><p id="3de220e6-7311-80e7-b218-c9a98d1d0de2" class="" dir="auto">「記得剛才送進太空船的能源球嗎？我們要在無重力狀態中，將能源球放進『主動力引擎』中，而這次要傳輸的是巨型能源球；能源球依然不能用手碰觸，所以要使用這條『輻射隔絕毯』（毛巾）進行運輸。現在要請各位太空人們組成運輸帶，過程中請勿任意離開隊伍，若有能源球掉落，老師會前往處理，不要擔心！準備好了嗎？看看我們在時間內可以傳幾顆能源球吧！」（進行<strong>階段一</strong>）</p><p id="3de220e6-7311-80c7-a4fb-c5869fd6c145" class="" dir="auto">「能源球都已經進入主動力引擎了，我們也準備要出發，只要搧動能源扇，讓所有能源球升空，就能啟動引擎！但是每一把能源扇啟動15秒就要冷卻至少15秒，所以每一位太空人搧15秒鐘後，下一位太空人就要趕快上前接續搧15秒鐘，輪流搧直到能源球衝出來！請所有太空人就位，準備好了嗎？小朋友，『<strong>太空引擎！』</strong>（所有人一起喊：）<strong>『Power~~~~~on！』</strong>」（進行<strong>階段二</strong>）</p><p id="3de220e6-7311-80f4-b91d-f0bc99cbc6c8" class="" dir="auto"><strong>遊戲步驟</strong></p><p id="3de220e6-7311-802b-8ca2-f94494a0221f" class="" dir="auto"><strong>【階段一：無重力能源運輸】（毛巾傳球）</strong></p><ol type="1" id="3c8220e6-7311-803d-99df-e92c948f3f10" class="numbered-list" start="1" dir="auto"><li>將小朋友兩兩分組（身高相近者為一組），每組一條毛巾（輻射隔絕毯），排成一條傳輸帶。</li></ol><ol type="1" id="3de220e6-7311-8000-9225-dc7317a9ca4d" class="numbered-list" start="2" dir="auto"><li>隊伍起點由老師將大氣球（能源球）放置到第一組的毛巾上，小朋友手拉毛巾以微彈或滾動氣球的方式，將球傳給下一組，最終運送到紙箱（主動力引擎，下方風門關閉）中。</li></ol><ol type="1" id="3de220e6-7311-8031-9898-ca29a376eaa3" class="numbered-list" start="3" dir="auto"><li>小朋友在過程中切勿離開隊伍，若有氣球掉落，則由老師撿球。</li></ol><ol type="1" id="3e2220e6-7311-80c3-bff3-e16c9a4f533e" class="numbered-list" start="4" dir="auto"><li>掉落規則：老師可視學生能力，決定在掉落後要繼續傳還是重新傳（需於一開始時就決定）。</li></ol><p id="3de220e6-7311-80b7-bdd0-f75316e37541" class="" dir="auto"><strong>【階段二：啟動主動力引擎】（集體搧氣球升空）</strong></p><ol type="1" id="3e2220e6-7311-808b-8f87-ee0556af2610" class="numbered-list" start="1" dir="auto"><li>收起毛巾，將小朋友組成的傳輸帶直接切成四組，分別排在桌子（或凳子）4邊；如有2個紙箱則分成八組。</li></ol><ol type="1" id="3de220e6-7311-80a3-87e3-c059837f9e78" class="numbered-list" start="2" dir="auto"><li>將放滿氣球（加入早鳥小氣球）的紙箱（主動力引擎，此時下方風門關閉）放置桌面（或凳子）上，每組第一位小朋友先手拿扇子，另一位站在後方等待。</li></ol><ol type="1" id="3de220e6-7311-8097-83c3-e969e8616b29" class="numbered-list" start="3" dir="auto"><li>主領老師帶領小朋友喊口號「<strong>太空引擎！Power~~~~on！</strong>」後，打開風門，開始倒數計時，小朋友開始搧風。</li></ol><ol type="1" id="3de220e6-7311-80e4-b8e6-d205123dd8e2" class="numbered-list" start="4" dir="auto"><li>每個人只有15秒（老師可視情況調整秒數）的搧風時間，老師倒數至「<strong>3、2、1、換人！</strong>」，下一位就要趕快上前接力搧風。</li></ol><ol type="1" id="3c8220e6-7311-8089-b2a4-c2a3d7138866" class="numbered-list" start="5" dir="auto"><li>將所有（或部分）氣球從紙箱中搧出來即完成。</li></ol><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="409220e6-7311-80c3-bd04-c6a36a3de29d" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="409220e6-7311-8050-8636-d6570358f779" class="" dir="auto"><strong>補充說明</strong></p><ol type="1" id="409220e6-7311-800d-be69-e5c9ef6ca401" class="numbered-list" start="1" dir="auto"><li>氣球數量越多、紙箱越大，務必將紙箱四邊都開口，風力才足夠讓氣球升空。</li></ol><ol type="1" id="409220e6-7311-80bb-ad86-c9e2d0ba9b1e" class="numbered-list" start="2" dir="auto"><li>紙箱數量：原則上以8人一個紙箱為基準（也就是每個風口2人輪流），但人少時可4人一個紙箱，人多時12人一個紙箱，老師皆可按人數自行調整。</li></ol><ol type="1" id="409220e6-7311-80e7-98bc-c384895e1774" class="numbered-list" start="3" dir="auto"><li>搧到最後，紙箱內可能會有零星氣球無法搧出，所以老師可視情況決定遊戲是否完成。</li></ol></div></aside><h3 id="414220e6-7311-8020-88d3-efe5f473ff88" class="" dir="auto">活動結語</h3><p id="3c8220e6-7311-80c0-a129-cd8fbb8b89b1" class="" dir="auto">「各位太空人真是太棒了！注意！艙門關閉中，引擎已啟動，太空船即將進入發射軌道，現在，請所有太空人回到位置上就位（引導小朋友回到座位區），啟動<strong>『安全模式』</strong>（小朋友回：<strong>『Safe！』</strong>手抱胸），我們準備出發！」</p><p id="3de220e6-7311-800c-a482-d65fbd133c03" class="" dir="auto">（播放影片1）</p><h2 id="3fa220e6-7311-8055-a0a9-ce1f1a7142f2" class="" dir="auto">影片１：《太空船出發》</h2><figure id="3fa220e6-7311-8084-bac0-dc8e77e10d42" dir="ltr"><div class="source"><a href="%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%851.pdf" data-notion-file="%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%851.pdf" data-notion-file-alias="沉浸式闖關-太空之旅1.pdf">沉浸式闖關-太空之旅1.pdf</a></div></figure><h2 id="3c8220e6-7311-80f3-9041-fe8eb51c1896" class="" dir="auto">闖關活動１：《找出座標》</h2><blockquote id="3c8220e6-7311-805b-bb89-d4d693778324" class="" dir="auto"><strong>預計時間</strong>：13分鐘</blockquote><blockquote id="3de220e6-7311-8005-995b-d7158e7a96ce" class="" dir="auto"><strong>場地：</strong>影片座位區</blockquote><blockquote id="3de220e6-7311-8098-ba86-fa59335335d4" class="" dir="auto"><strong>老師人數及任務：</strong>1+3位（按組數決定）<ul id="3de220e6-7311-8072-8d32-f35fd48c6a1a" class="bulleted-list" dir="auto"><li style="list-style-type:disc">主帶領老師：1位，負責宣布題目，計算時間，並掌握整體氣氛。</li></ul><ul id="3de220e6-7311-80ae-af8a-fcee201683b3" class="bulleted-list" dir="auto"><li style="list-style-type:disc">輔助老師：2-3位，在分組時進入小組，協助帶領分配蒐集物資，確認學生找到的東西。</li></ul></blockquote><table id="cfcf7bab-676c-4856-a269-3b2ad04df8ce" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="e89d6ad0-de98-444f-8121-2e506d48c601" dir="ltr"><th id="`}ND" class="simple-table-header-color simple-table-header"><strong>需要的教具</strong></th><th id=":s&lt;_" class="simple-table-header-color simple-table-header" style="width:171px"><strong>數量</strong></th><th id="M=\~" class="simple-table-header-color simple-table-header" style="width:323px"><strong>說明／替代品</strong></th></tr></thead><tbody><tr id="dcfaa54a-7708-4a3f-a50e-4a54cac5838e" dir="ltr"><td id="`}ND" class="">題目ppt</td><td id=":s&lt;_" class="" style="width:171px">1份。</td><td id="M=\~" class="" style="width:323px">可將題目寫在A4紙上，每次展開一張。</td></tr><tr id="85962a54-edc7-45e5-bdd2-5ba93105078b" dir="ltr"><td id="`}ND" class="">物品收集箱</td><td id=":s&lt;_" class="" style="width:171px">3個。</td><td id="M=\~" class="" style="width:323px">按組數調整數量。</td></tr><tr id="6f9541dc-5956-40cd-a09f-3d90f5882d18" dir="ltr"><td id="`}ND" class="">白板</td><td id=":s&lt;_" class="" style="width:171px">1張。</td><td id="M=\~" class="" style="width:323px">全開海報紙。</td></tr><tr id="4d488a04-b02b-4295-ba93-619cce89a790" dir="ltr"><td id="`}ND" class="">白板筆</td><td id=":s&lt;_" class="" style="width:171px">1支。</td><td id="M=\~" class="" style="width:323px">麥克筆。</td></tr></tbody></table><h3 id="3c8220e6-7311-80ec-ac5f-d74776e4abca" class="" dir="auto">活動流程</h3><p id="3de220e6-7311-80ff-be8a-d40270fda8d5" class="" dir="auto"><strong>情境台詞</strong></p><p id="3de220e6-7311-80d7-bb06-ee597c38b7ff" class="" dir="auto">「<strong>呼叫太空人！over！</strong>」（小朋友回答：「<strong>收到！over！</strong>」）</p><p id="3de220e6-7311-80e3-9d7f-c655babb9f2f" class="" dir="auto">「你們的任務來了！現在月球無法定位，導航斷訊中，伊斯特號失去方向！我們需要重新找到月球座標，座標就隱藏在太空寶貝傳過來的物資訊號中，只要蒐集物資清單上的東西，就能解鎖月球座標了！我們先打開第一項物資清單，太空人們！我們需要的是…………..」（進行<strong>階段一</strong>）</p><p id="3de220e6-7311-806e-b993-eb0c2e34388b" class="" dir="auto">「小朋友，『<strong>安全模式！</strong>』（讓小朋友坐回位置上並喊口號做動作）模式解除！現在所有物品都已經找到了，各位太空人，讓我們一起確認月球座標！剛剛的物資清單是這樣（播放ppt），我們把數字填上去........…」（進行<strong>階段二</strong>）</p><p id="3de220e6-7311-807b-8be3-ce1a0e066746" class="" dir="auto"><strong>遊戲步驟</strong></p><p id="3de220e6-7311-80af-a200-da379c5188d9" class="" dir="auto"><strong>【階段一：打開物資清單】（支援前線）</strong></p><ol type="1" id="3fa220e6-7311-803a-b361-fc74438b2cad" class="numbered-list" start="1" dir="auto"><li>分組說明：將小朋友按座位區塊分組，如左、中、右（每一組也可安排一位老師或助教），並發給每一組一個「物品收集箱」（或按年齡分組，再讓同組的人坐在一起）。</li></ol><ol type="1" id="3de220e6-7311-80a4-a914-f4566f99e3c8" class="numbered-list" start="2" dir="auto"><li>活動進行三回合，老師依序播放題目ppt，宣布每回合的物資。（物資內容可按各場地狀況更改，但數字不變。）<ol type="a" id="3fa220e6-7311-80da-9674-d2ad72be8b76" class="numbered-list" start="1" dir="auto"><li>回合一題目：5本聖經、8個奉獻信封袋。</li></ol><ol type="a" id="3fa220e6-7311-808e-a810-c5ee4b1aaedb" class="numbered-list" start="2" dir="auto"><li>回合二題目：11隻鞋子、2支筆。</li></ol><ol type="a" id="3fa220e6-7311-80b9-853d-cd7e91305526" class="numbered-list" start="3" dir="auto"><li>回合三題目：5個水壺、3樣黃色或是會發光的東西。</li></ol></li></ol><ol type="1" id="3fa220e6-7311-8088-9b96-fa0dac36dec4" class="numbered-list" start="3" dir="auto"><li>老師喊<strong>「出發！」</strong>後，請小朋友按照題目，現場找出規定的物品，放進「物品收集箱」（建議一組一個箱子）。</li></ol><ol type="1" id="3fa220e6-7311-806f-8467-f44ab08eb5bb" class="numbered-list" start="4" dir="auto"><li>每回合限時30-60秒（老師視情況調整），收集到所有物品後，全組一起蹲下（或回到位置上坐下）喊<strong>「完成！」</strong>。老師按照完成順序，前往確認每組收集的物品是否正確；全部確認完成後進行下一回合，直到三回合進行完畢。</li></ol><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3fa220e6-7311-80b7-b1ad-fde0464fa4a1" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="3fa220e6-7311-80c1-8ce9-c14c3f04a9b4" class="" dir="auto"><strong>補充玩法</strong>（可隨不同情況任意搭配）</p><ol type="1" id="3fa220e6-7311-8059-8b22-c38ce6b3d5c4" class="numbered-list" start="1" dir="auto"><li><strong>省時玩法</strong><ol type="a" id="3fa220e6-7311-8029-9c7d-fad72d6cee20" class="numbered-list" start="1" dir="auto"><li>說明：若時間不足，可進行省時玩法。</li></ol><ol type="a" id="3fa220e6-7311-8068-a5c9-d9957b94441d" class="numbered-list" start="2" dir="auto"><li>進行方式：一次公布三回合的題目，一組負責一題（如5本聖經＋8個奉獻信封袋），三組同時出發尋找物資。</li></ol></li></ol><ol type="1" id="3fa220e6-7311-80bb-9861-c970392dbf83" class="numbered-list" start="2" dir="auto"><li><strong>不分組玩法</strong><ol type="a" id="3fa220e6-7311-800b-a00d-dbd8be603b8c" class="numbered-list" start="1" dir="auto"><li>說明：若人數不足，可進行不分組玩法。</li></ol><ol type="a" id="3fa220e6-7311-80c0-a5c5-dd703e75534f" class="numbered-list" start="2" dir="auto"><li>進行方式：一次公布三回合的題目，讓小朋友報數後，依序分配任務：一人負責一項（如11隻鞋子或2支筆），再同時出發尋找物資。</li></ol></li></ol></div></aside><p id="3c8220e6-7311-800a-84ed-d7567ba32c9d" class="" dir="auto"><strong>【階段二：寫出座標】</strong></p><ol type="1" id="3de220e6-7311-8020-b684-ca8f37753e5d" class="numbered-list" start="1" dir="auto"><li>翻開白板（或全開海報紙），上面有七個座標空格：〔__〕〔__〕．〔__〕〔__〕．〔__〕〔__〕．〔__〕</li></ol><ol type="1" id="3de220e6-7311-8037-b0e2-ed5c9cbb7f69" class="numbered-list" start="2" dir="auto"><li>播放ppt題目影片，帶領小朋友回顧題目，並依每樣物品的數量填上數字。</li></ol><ol type="1" id="3de220e6-7311-805e-9316-fbfd8a73da93" class="numbered-list" start="3" dir="auto"><li>得出座標為：〔５〕〔８〕．〔１〕〔１〕．〔２〕〔５〕．〔３〕</li></ol><h3 id="3c8220e6-7311-80fd-8b2e-e014e465393b" class="" dir="auto">活動結語</h3><p id="3c8220e6-7311-80f3-9f94-ece5ee489014" class="" dir="auto">「我們找出月球座標了！所有太空人跟著艦長一起念出月球座標：『５８．１１．２５．３』！真是太棒了！現在，<strong>安全模式！</strong>（小朋友喊口號並做出指定動作）非常好，都繫好安全帶了！我們將重新定位月球座標，繼續我們的繞月之旅！」</p><p id="3de220e6-7311-8012-a7c4-d255b92995fb" class="" dir="auto">（播放影片2）</p><h2 id="3fa220e6-7311-80f5-8180-d2336262293d" class="" dir="auto">影片２：《能量危機》</h2><figure id="3fa220e6-7311-80b0-abea-dceb259e4654" dir="ltr"><div class="source"><a href="%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%852_Rev_1103.pdf" data-notion-file="%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%852_Rev_1103.pdf" data-notion-file-alias="沉浸式闖關-太空之旅2_Rev 1103.pdf">沉浸式闖關-太空之旅2_Rev 1103.pdf</a></div></figure><h2 id="3c8220e6-7311-80c5-aad4-e62cb71ca011" class="" dir="auto">闖關活動２：《能量補充》</h2><blockquote id="3c8220e6-7311-8001-ad5e-df5b7e22bd1b" class="" dir="auto"><strong>預計時間</strong>：15-20分鐘</blockquote><blockquote id="3de220e6-7311-80a3-8749-ce1a2e6e0ee1" class="" dir="auto"><strong>場地：</strong>遊戲活動區</blockquote><blockquote id="3de220e6-7311-80ab-ac86-c72791a46078" class="" dir="auto"><strong>老師人數及任務：</strong>1+3位（按組數決定）<ul id="3de220e6-7311-808f-9895-e496f5d190da" class="bulleted-list" dir="auto"><li style="list-style-type:disc">主帶領老師：1位，引導學生前往遊戲場地，說明規則、計時（扣杯）、現場氣氛掌握。</li></ul><ul id="3de220e6-7311-80a5-9050-e326e52faa0a" class="bulleted-list" dir="auto"><li style="list-style-type:disc">輔助老師：2-3位，協助各組排頭擲骰子後放置杯子。</li></ul></blockquote><table id="795166c6-4259-4637-8382-cd6a6bad9b6f" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="04626332-eacb-400d-824e-9b3c0d8c0238" dir="ltr"><th id="sGjl" class="simple-table-header-color simple-table-header"><strong>需要的教具</strong></th><th id="Ci]F" class="simple-table-header-color simple-table-header"><strong>數量</strong></th><th id="]dPZ" class="simple-table-header-color simple-table-header" style="width:317px"><strong>說明／替代品</strong></th></tr></thead><tbody><tr id="ce72149b-afad-45d2-82fb-33169a30ef0b" dir="ltr"><td id="sGjl" class="">紙杯</td><td id="Ci]F" class="">紅、黃、藍三色紙杯共30個（每色10個）。</td><td id="]dPZ" class="" style="width:317px">同尺寸手搖飲料紙杯，顏色可用標籤紙貼上，或用麥克筆在杯身上標記出不同顏色即可。</td></tr><tr id="23b584cd-57c9-46d7-ba39-374ae0b1c3f0" dir="ltr"><td id="sGjl" class="">肢體骰子</td><td id="Ci]F" class="">2-3個（每隊各一）。</td><td id="]dPZ" class="" style="width:317px">骰面--頭頂、脖子、手背、大腿、膝蓋、腳板。</td></tr><tr id="4458d4f3-c81a-4eee-87ee-9a6cb866914e" dir="ltr"><td id="sGjl" class="">桌子</td><td id="Ci]F" class="">1張，用於疊放紙杯金字塔。</td><td id="]dPZ" class="" style="width:317px">也可以直接放置於地面。</td></tr><tr id="bd32e037-682e-4c5b-95a9-2e3258b4f557" dir="ltr"><td id="sGjl" class="">椅子</td><td id="Ci]F" class="">2-3張（每隊各一）。</td><td id="]dPZ" class="" style="width:317px">放置於起點處，擺放骰子與杯子。<br/>也可直接放置於地面。</td></tr><tr id="409220e6-7311-80f3-b2d3-f78c4cf8f493" dir="ltr"><td id="sGjl" class="">計時鬧鐘</td><td id="Ci]F" class="">每30秒發出警報。（視情況使用）</td><td id="]dPZ" class="" style="width:317px">手機計時器。</td></tr></tbody></table><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3fb220e6-7311-80b3-af79-f1c14917d577" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="3fb220e6-7311-80af-8ba4-fb6a01fedfba" class="" dir="auto"><strong>骰面說明：</strong>可用點數對應肢體部位。</p><ol type="1" id="3fb220e6-7311-805a-b6d3-fa960e397022" class="numbered-list" start="1" dir="auto"><li>頭頂：將杯子頂在頭頂上方。</li></ol><ol type="1" id="3fb220e6-7311-8014-8c7d-d59c84c08f97" class="numbered-list" start="2" dir="auto"><li>脖子：將杯子夾在脖子與肩膀之間。</li></ol><ol type="1" id="3fb220e6-7311-8079-b54a-d4ba7a3c9e5e" class="numbered-list" start="3" dir="auto"><li>手背：將杯子放在手背上（較小的孩子可用雙手手背）。</li></ol><ol type="1" id="3fb220e6-7311-8073-8ced-f61e829977bb" class="numbered-list" start="4" dir="auto"><li>大腿：蹲下併攏大腿以放置杯子。</li></ol><ol type="1" id="3fb220e6-7311-80f0-a99e-d3f140cb4a71" class="numbered-list" start="5" dir="auto"><li>膝蓋：用膝蓋夾杯子。</li></ol><ol type="1" id="3fb220e6-7311-8067-afdd-f350402444eb" class="numbered-list" start="6" dir="auto"><li>腳板：用腳丫內側將杯子夾好。</li></ol></div></aside><h3 id="3c8220e6-7311-80e0-aa91-fad34b6fbe9a" class="" dir="auto">活動流程</h3><p id="3de220e6-7311-808b-8ef1-ed0754419d3e" class="" dir="auto"><strong>情境台詞</strong></p><p id="3e2220e6-7311-806d-8dcc-c27bbb980a48" class="" dir="auto">「<strong>呼叫太空人！Over！</strong>」（小朋友回答：「<strong>收到！over！</strong>」）</p><p id="3e2220e6-7311-80ac-9058-dfd5a16ee10d" class="" dir="auto">「太空寶貝陷入危機了！他們的能量正在不斷流失！大家一起來看看他們的能量塔（老師現場擺放一座滿格的能量塔作為說明），這是滿格的狀態，但是他們現在都不足兩層，甚至藍寶（藍色杯子塔）只剩下一層不到，就要熄滅了！太空人們！現在是我們出動的時刻！我們要前往任務區，出發！」</p><p id="3e2220e6-7311-80a2-a27b-d41eea954882" class="" dir="auto">（老師引導前往遊戲活動區，分組站定，起點處設置椅子擺放骰子與要運送的杯子）</p><p id="3e2220e6-7311-808c-9180-c1a6c9ef77bf" class="" dir="auto">「大家看到前面的能量塔嗎？我們需要將能量塔重新補滿！準備好了嗎？太空人出動！」</p><p id="3de220e6-7311-80fa-91e4-dc9752994062" class="" dir="auto"><strong>遊戲步驟（紙杯疊塔）</strong></p><ol type="1" id="3fa220e6-7311-8059-b622-f5866619c514" class="numbered-list" start="1" dir="auto"><li>分組說明：將學生分為三組（每一組4-6人）。</li></ol><ol type="1" id="3de220e6-7311-804e-98e2-c7ce518a49a7" class="numbered-list" start="2" dir="auto"><li>遊戲初始設置：終點桌上預先擺好三座未完成的能量塔（共需10個杯子，排列結構為4-3-2-1，老師可按各組人數調整要補的杯子數，讓每位學生至少可以運送一次）：<ol type="a" id="3de220e6-7311-8078-bb92-d223b7bd6daa" class="numbered-list" start="1" dir="auto"><li>黃塔：預放4個杯子（需再補6個）。</li></ol><ol type="a" id="3de220e6-7311-806c-88f7-ce306b080943" class="numbered-list" start="2" dir="auto"><li>紅塔：預放5個杯子（需再補5個）。</li></ol><ol type="a" id="3de220e6-7311-80ff-8fa3-ff7756178589" class="numbered-list" start="3" dir="auto"><li>藍塔：預放1個杯子（需再補9個）。</li></ol></li></ol><ol type="1" id="3de220e6-7311-8029-828a-cef0147f7cc8" class="numbered-list" start="3" dir="auto"><li>運送方式：<ol type="a" id="3de220e6-7311-80b0-8688-c35220b10f7b" class="numbered-list" start="1" dir="auto"><li>將學生分為紅、黃、藍三組（老師可按學生能力或人數讓他們負責不同塔堆疊），各組每次出發前各自投擲骰子。</li></ol><ol type="a" id="3de220e6-7311-8065-a8ec-e1f897f87af7" class="numbered-list" start="2" dir="auto"><li>依照骰面指定的肢體，每次運送1個杯子到終點能量塔前，全程不可用手扶握杯子。</li></ol><ol type="a" id="3de220e6-7311-80d0-893a-c9ebc4a058f2" class="numbered-list" start="3" dir="auto"><li>抵達後將杯子按金字塔順序（ex.底層放滿4個後才往上放）疊放上去。<ol type="i" id="3de220e6-7311-8088-95c9-f5da86325ccd" class="numbered-list" start="1" dir="auto"><li>完成堆疊者要回到原點與下一位擊掌，下一位即可擲骰子出發。</li></ol></li></ol><ol type="a" id="3de220e6-7311-804f-9c05-f0f04bc23ae3" class="numbered-list" start="4" dir="auto"><li>注意：運送過程中若杯子掉落，則原地撿起繼續前進；若塔崩則重新疊好即可。</li></ol></li></ol><ol type="1" id="3de220e6-7311-80ed-9e87-c76e59d60ec9" class="numbered-list" start="4" dir="auto"><li>堆疊完成的小組請老師指引，前往協助尚未運送完成的小組，進行運送杯子與疊塔。</li></ol><ol type="1" id="3de220e6-7311-80b0-8050-f26193004fed" class="numbered-list" start="5" dir="auto"><li>三座能量金字塔都完成堆疊後，任務即完成。</li></ol><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3fa220e6-7311-809b-98ee-eb094cfdfc46" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="3fa220e6-7311-8009-87e2-ee61a20f3c0c" class="" dir="auto"><strong>補充玩法</strong></p><ol type="1" id="3fb220e6-7311-80ca-9451-f78d0cf1a70a" class="numbered-list" start="1" dir="auto"><li><strong>少組玩法</strong><ol type="a" id="3fb220e6-7311-8027-8a63-c65d15364287" class="numbered-list" start="1" dir="auto"><li>說明：若組數不足，可進行此遊戲設置。</li></ol><ol type="a" id="3fb220e6-7311-80f1-addf-ebc75d5f1e68" class="numbered-list" start="2" dir="auto"><li>進行方式：減少能量塔數量（兩組就擺放兩座塔；不分組則可以只放一座塔），並按人數調整要補的杯子數，讓每位學生至少可以運送一次。</li></ol><ol type="a" id="409220e6-7311-8030-8658-e1eabe5c6c85" class="numbered-list" start="3" dir="auto"><li>同理，如人數增加，也可以隨之增加能量塔數量。</li></ol></li></ol><ol type="1" id="3fa220e6-7311-80af-a46b-cd9438e18d72" class="numbered-list" start="2" dir="auto"><li><strong>進階玩法：能量流失</strong><ol type="a" id="3fa220e6-7311-80f7-8df2-e2a28d99aca2" class="numbered-list" start="1" dir="auto"><li>說明：此扣杯機制會增加難度，可視學生情況決定是否執行。</li></ol><ol type="a" id="3fa220e6-7311-80f0-a949-d7260734b66a" class="numbered-list" start="2" dir="auto"><li>進行方式：活動初始2分鐘內為安全時間。2分鐘後進入緊急狀態，每過30秒（秒數可自訂）警示音會響起，老師就會從<strong>尚未滿格</strong>的能量塔最上層拿掉一個杯子。堆疊完成的能量金字塔即可進行能量封存，不再扣杯。</li></ol></li></ol></div></aside><h3 id="3c8220e6-7311-801a-a91d-e11dab1f36f0" class="" dir="auto">活動結語</h3><p id="3c8220e6-7311-80c9-8425-ec671bbb329d" class="" dir="auto">（引導小朋友回到座位）</p><p id="3e2220e6-7311-80a0-9b57-d7cc9a6a6955" class="" dir="auto">「各位太空人，你們非常優秀的完成了任務！三位太空寶貝都重新恢復能量了！謝謝小朋友的幫忙！現在讓我們繼續往月亮前進吧！」</p><p id="3e2220e6-7311-806d-bed7-c93f41b46b72" class="" dir="auto">（播放影片3）</p><h2 id="3fa220e6-7311-80e7-bd59-eefc80ea53b2" class="" dir="auto">影片３：《風暴來襲》</h2><figure id="3fa220e6-7311-802c-9f3a-f301e2c863a3" dir="ltr"><div class="source"><a href="%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%853.pdf" data-notion-file="%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%853.pdf" data-notion-file-alias="沉浸式闖關-太空之旅3.pdf">沉浸式闖關-太空之旅3.pdf</a></div></figure><h2 id="3c8220e6-7311-805c-b034-e403379e7e11" class="" dir="auto">闖關活動3：《驅散烏星雲．點亮月球》</h2><blockquote id="3c8220e6-7311-8029-9ffb-c17d55432be3" class="" dir="auto"><strong>預計時間</strong>：10-15分鐘</blockquote><blockquote id="3df220e6-7311-8029-b729-dc8ccc0080a4" class="" dir="auto"><strong>場地：</strong>活動遊戲區</blockquote><blockquote id="3df220e6-7311-80a2-a783-f1614b025601" class="" dir="auto"><strong>老師人數及任務：</strong>1+2位（按學生人數決定）<ul id="3df220e6-7311-8073-a75c-f5f6217104a8" class="bulleted-list" dir="auto"><li style="list-style-type:disc">主帶領老師：1位，負責活動帶領，引導確認紙條內容，帶領唸紙條內容。</li></ul><ul id="3e2220e6-7311-80ab-83ae-c8b2be08e883" class="bulleted-list" dir="auto"><li style="list-style-type:disc">輔助老師：2位，階段一協助取下黏住的碎片，階段二協助拼貼話語碎片。</li></ul></blockquote><table id="3e3220e6-7311-8039-946b-dbeb14accfe6" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3e3220e6-7311-8007-8cea-f8e058d21f54" dir="ltr"><th id="_M&gt;J" class="simple-table-header-color simple-table-header" style="width:118.65000915527344px"><strong>需要的教具</strong></th><th id="ku^&lt;" class="simple-table-header-color simple-table-header" style="width:238.66668701171875px"><strong>數量</strong></th><th id="sJM[" class="simple-table-header-color simple-table-header" style="width:340.66668701171875px"><strong>說明／替代品</strong></th></tr></thead><tbody><tr id="3e3220e6-7311-805f-b635-e514710b302d" dir="ltr"><td id="_M&gt;J" class="" style="width:118.65000915527344px">黏黏手</td><td id="ku^&lt;" class="" style="width:238.66668701171875px">一人1個，且總數量需大於小朋友人數（可能被拉斷，需多幾個備用）。</td><td id="sJM[" class="" style="width:340.66668701171875px">  1. 雙面膠竹筷：在竹筷的一端黏上雙面膠。<br/>  2. 扇子：所有人使用能源扇，合力將碎片搧出風暴範圍（童軍繩圈或桌子），再引導小朋友拾取碎片拼貼完成。</td></tr><tr id="3e3220e6-7311-800f-a837-dde474cf35b6" dir="ltr"><td id="_M&gt;J" class="" style="width:118.65000915527344px">童軍繩</td><td id="ku^&lt;" class="" style="width:238.66668701171875px">【6-12人】2-3條；【12-18人】4-5條。</td><td id="sJM[" class="" style="width:340.66668701171875px">桌子</td></tr><tr id="3e3220e6-7311-80b0-ab80-f839d883f55e" dir="ltr"><td id="_M&gt;J" class="" style="width:118.65000915527344px">白板+磁鐵</td><td id="ku^&lt;" class="" style="width:238.66668701171875px">1面，磁鐵數個。</td><td id="sJM[" class="" style="width:340.66668701171875px">牆面（可張貼紙條）、全開海報紙</td></tr><tr id="3e3220e6-7311-80f5-9ad5-de36243ef505" dir="ltr"><td id="_M&gt;J" class="" style="width:118.65000915527344px">話語碎片</td><td id="ku^&lt;" class="" style="width:238.66668701171875px">36片。</td><td id="sJM[" class="" style="width:340.66668701171875px">PDF檔案，每張用不同顏色的紙張列印後，分別裁切成6-7片，碎片數量可按學生人數增減，讓每個小朋友至少都可以黏到1-2張。</td></tr><tr id="3fb220e6-7311-8006-ace9-d0944d51a9bf" dir="ltr"><td id="_M&gt;J" class="" style="width:118.65000915527344px">透明膠帶台</td><td id="ku^&lt;" class="" style="width:238.66668701171875px">2-3個，按人數增減數量。</td><td id="sJM[" class="" style="width:340.66668701171875px"></td></tr></tbody></table><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3e2220e6-7311-8052-9aeb-d2be381cc1a9" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="3e2220e6-7311-802f-a6d9-ecabbe1454bb" class="" dir="auto"><strong>鼓勵話語清單：</strong></p><ol type="1" id="3e2220e6-7311-804e-9d68-c7ea4c818189" class="numbered-list" start="1" dir="auto"><li>「你是上帝獨一無二的創造！」</li></ol><ol type="1" id="3e2220e6-7311-80a5-ac09-fd9bf9c916de" class="numbered-list" start="2" dir="auto"><li>「有你的陪伴，黑夜不再可怕。」</li></ol><ol type="1" id="3e2220e6-7311-8059-bea0-fb50a78ad500" class="numbered-list" start="3" dir="auto"><li>「在耶穌眼中，你永遠值得被愛。」</li></ol><ol type="1" id="aa186364-555c-47be-9a67-fa4b58a66cdb" class="numbered-list" start="4" dir="auto"><li>「即使滿身坑洞，你依然能反射溫柔的光。」</li></ol><ol type="1" id="8db947b3-bc48-4925-abb1-9dc2c68256e2" class="numbered-list" start="5" dir="auto"><li>「黑暗不能打倒你，因為光已經照亮了你。」</li></ol><ol type="1" id="5cedb1fc-1fe2-451f-ae66-774da9cb1cbf" class="numbered-list" start="6" dir="auto"><li>「愛哭也沒關係，我也喜歡愛哭的你！」</li></ol></div></aside><h3 id="3c8220e6-7311-800d-9fcd-e381495f51d1" class="" dir="auto">活動流程</h3><p id="3df220e6-7311-803c-ab92-df60c36c29f7" class="" dir="auto"><strong>情境台詞</strong></p><p id="3e2220e6-7311-801e-a7d7-cbb0162e0ffd" class="" dir="auto">「太空人們！又是需要你們的時刻了！如果烏星雲風暴一直存在，我們就再也看不到月亮了！現在，我們要協助太空寶貝，打敗烏星雲風暴！太空人們，我們一起出發！」</p><p id="3e2220e6-7311-80c2-ad62-c1ae3002887e" class="" dir="auto">（引導小朋友到活動遊戲區，圍著童軍繩圈外圍坐下）</p><p id="3e2220e6-7311-806b-80da-f2ff16265522" class="" dir="auto">「你們看，烏星雲風暴將鼓勵月球的話都打碎了，我們要想辦法把他們拿出來拚好！但是烏星雲風暴周圍十分危險，我們若是隨意靠近，很快地也會被烏星雲風暴吞噬！還好我們有『引力黏黏手』這個超級工具可以使用！我們一起把碎片黏出來，黏完後再進行拼貼，我們開始吧！」（進行<strong>階段一</strong>）</p><p id="3e2220e6-7311-80c7-b7eb-d2ceae0e14ae" class="" dir="auto">「哇！所有碎片都到手了，現在我們要將碎片黏好，再把上面鼓勵的話唸出來，打敗烏星雲風暴！太空人們加油！」（進行階<strong>段二</strong>）</p><p id="3df220e6-7311-80f8-b514-ce85354cfcbf" class="" dir="auto"><strong>遊戲步驟</strong></p><p id="3e2220e6-7311-808c-a275-da0d03e1422a" class="" dir="auto"><strong>【階段一：黏出碎片】</strong></p><ol type="1" id="3e2220e6-7311-80d4-b5cd-d1828cc3f645" class="numbered-list" start="1" dir="auto"><li>遊戲初始設置：<ol type="a" id="3e2220e6-7311-8035-90f7-df9c6b3fb9bc" class="numbered-list" start="1" dir="auto"><li>將童軍繩相連接，圍成一個大繩圈（老師可按場地及人數調整繩圈大小）。</li></ol><ol type="a" id="3e2220e6-7311-8080-85cb-de10932fe2e6" class="numbered-list" start="2" dir="auto"><li>老師將剪好的碎片，分散放在童軍繩圈靠中間的位置。</li></ol><ol type="a" id="3e2220e6-7311-80b3-a16c-c740030c4bba" class="numbered-list" start="3" dir="auto"><li>也可用桌子取代童軍繩圈，並在桌子四周圍出真空區。</li></ol></li></ol><ol type="1" id="3c8220e6-7311-807d-8285-e4a0a567b08e" class="numbered-list" start="2" dir="auto"><li>將黏黏手發給小朋友，引導分散蹲坐在繩圈周圍（如用桌子則站在真空區外側）。</li></ol><ol type="1" id="3df220e6-7311-8091-a5a1-c8ee9a648fae" class="numbered-list" start="3" dir="auto"><li>同時甩出黏黏手，黏回碎片，重覆動作直到碎片被黏完。</li></ol><ol type="1" id="3e2220e6-7311-80ca-994f-e7c198b7a35e" class="numbered-list" start="4" dir="auto"><li>注意：活動過程中，讓小朋友蹲或坐在繩圈周圍不移動，身體任一部位不可碰到繩圈內的地面。</li></ol><p id="3e2220e6-7311-80c6-950d-e8042b77f981" class="" dir="auto"><strong>【階段二：拼貼碎片】</strong></p><ol type="1" id="3e2220e6-7311-8034-9950-c5a185d64fe7" class="numbered-list" start="1" dir="auto"><li>輔助老師引導小朋友按照碎片顏色分組聚集，並將碎片拼完黏貼成完整紙張後，交給主帶領老師貼到白板上。</li></ol><ol type="1" id="3e2220e6-7311-804c-8926-d6789b8bd438" class="numbered-list" start="2" dir="auto"><li>所有紙張都拼完並貼上白板後，老師帶領小朋友一起唸出紙張上的話。</li></ol><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="413220e6-7311-80ba-92cd-d57e40cba08d" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="413220e6-7311-8059-bcb9-e3d1b33871d1" class="" dir="auto"><strong>補充說明</strong></p><p id="413220e6-7311-80d6-8b84-d5da9021bb0a" class="" dir="auto">若以扇子取代黏黏手，可進行以下配置：</p><ol type="1" id="413220e6-7311-8064-8db8-fd17d7143ba3" class="numbered-list" start="1" dir="auto"><li>遊戲初始設置與黏黏手相同。</li></ol><ol type="1" id="413220e6-7311-8070-9daf-e50f67fcf271" class="numbered-list" start="2" dir="auto"><li>將扇子發給小朋友後，引導分散蹲坐在繩圈周圍（如用桌子則站在真空區外側）。</li></ol><ol type="1" id="413220e6-7311-8000-916e-fe8d447e9e6a" class="numbered-list" start="3" dir="auto"><li>所有人同時使用能源扇，合力將碎片搧出風暴範圍（童軍繩圈或桌子），再引導小朋友拾取碎片拼貼完成。</li></ol></div></aside><h3 id="3c8220e6-7311-800d-a942-e0e74f47e346" class="" dir="auto">活動結語</h3><p id="3c8220e6-7311-80d8-b68b-d484fbc5ee4f" class="" dir="auto">「謝謝各位太空人，碎片都黏好了，我們一起把鼓勵的話唸出來！（老師唸一句，小朋友接著複誦一句）………..太棒了！我們打敗烏星雲風暴，月亮也終於可以重新反射出光芒！讓我們繼續完成繞月之旅吧！」</p><p id="3e2220e6-7311-8093-9c17-e51b557b70b9" class="" dir="auto">（引導小朋友回到座位區，並播放影片4）</p><h2 id="3f9220e6-7311-8046-a30f-f6a6396c1ec6" class="" dir="auto">影片４：《你很重要》</h2><figure id="3fa220e6-7311-80df-a7ca-f5cdf8fa1072" dir="ltr"><div class="source"><a href="%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%854_Rev_1013.pdf" data-notion-file="%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%854_Rev_1013.pdf" data-notion-file-alias="沉浸式闖關-太空之旅4_Rev 1013.pdf">沉浸式闖關-太空之旅4_Rev 1013.pdf</a></div></figure><h2 id="3e2220e6-7311-8005-ae0c-fd564db3b527" class="" dir="auto">復活節信息及兒主宣傳</h2><blockquote id="3f8220e6-7311-803c-a7c4-fa200454ca43" class="" dir="auto"><strong>預計時間</strong>：25分鐘</blockquote><blockquote id="3f8220e6-7311-8089-9731-e23bf9c1d078" class="" dir="auto"><strong>場地</strong>：影片座位區</blockquote><blockquote id="3f8220e6-7311-8074-8170-f4e887dad5f8" class="" dir="auto"><strong>道具預備：</strong><ul id="40d220e6-7311-8000-bf4e-cbbe2cd05708" class="bulleted-list" dir="auto"><li style="list-style-type:disc">《復活節信息》PPT<figure id="40d220e6-7311-8068-9ea5-fd8f9963bef1" dir="ltr"><div class="source"><a href="%E5%BE%A9%E6%B4%BB%E7%AF%80%E4%BF%A1%E6%81%AF%E5%8F%8A%E5%85%92%E4%B8%BB%E5%AE%A3%E5%82%B3_Rev_1124.pdf" data-notion-file="%E5%BE%A9%E6%B4%BB%E7%AF%80%E4%BF%A1%E6%81%AF%E5%8F%8A%E5%85%92%E4%B8%BB%E5%AE%A3%E5%82%B3_Rev_1124.pdf" data-notion-file-alias="復活節信息及兒主宣傳_Rev 1124.pdf">復活節信息及兒主宣傳_Rev 1124.pdf</a></div></figure></li></ul><ul id="3f9220e6-7311-8017-95cb-f2a114432aa5" class="bulleted-list" dir="auto"><li style="list-style-type:disc">「耶穌」名牌：盡量大字，掛在輔助老師A的胸前。</li></ul><ul id="3f8220e6-7311-8068-b53c-f3198d105e4d" class="bulleted-list" dir="auto"><li style="list-style-type:disc">寶盒：掀蓋式的盒子。</li></ul><ul id="3f8220e6-7311-8063-9d4f-f4216cbef658" class="bulleted-list" dir="auto"><li style="list-style-type:disc">參與活動的學生名單：列印出來放在寶盒裡。</li></ul><ul id="3f8220e6-7311-80a5-a14b-f3df46028bca" class="bulleted-list" dir="auto"><li style="list-style-type:disc">黑布：可以把人整個蓋住的大塊黑布。</li></ul></blockquote><blockquote id="3f8220e6-7311-80af-93c1-f701b91bd4fc" class="" dir="auto"><strong>老師人數及任務</strong>：3位<ul id="3f8220e6-7311-80c1-905f-f703947084ef" class="bulleted-list" dir="auto"><li style="list-style-type:disc">主帶領老師：主講復活節信息者。</li></ul><ul id="3f8220e6-7311-80ff-9d85-d59a264ae6ea" class="bulleted-list" dir="auto"><li style="list-style-type:disc">輔助老師：需要2位能搭配信息演出戲劇，並有簡短台詞。</li></ul></blockquote><h3 id="3f9220e6-7311-80ea-8b31-edad0198b29b" class="" dir="auto">活動流程</h3><p id="3fe220e6-7311-8034-a84b-f467e94eb6eb" class="" dir="auto">開始講復活節信息前，建議先安排<strong>休息、喝水、上廁所</strong>時間。</p><h4 id="3f8220e6-7311-8050-842d-f708a8a864b0" class="" dir="auto"><strong>【階段一：回顧闖關動畫劇情，並連結生活經驗】（7-10 mins）</strong></h4><p id="3f8220e6-7311-8038-a2a6-e09a4334a5e6" class="" dir="auto"><strong>階段目標</strong></p><ol type="1" id="3f8220e6-7311-8062-bc2e-f994fffebc39" class="numbered-list" start="1" dir="auto"><li>確認學生有掌握到劇情，尤其以下幾點：<ol type="a" id="3f8220e6-7311-800e-a5f1-cd7691ff7561" class="numbered-list" start="1" dir="auto"><li>月球因為聽到許多周遭批評的聲音，最後覺得自己不重要、不被需要。</li></ol><ol type="a" id="3f8220e6-7311-802a-b5d7-d19321a5b707" class="numbered-list" start="2" dir="auto"><li>藍寶跟月球一樣，也覺得自己不重要、不被需要。</li></ol><ol type="a" id="3f8220e6-7311-805b-b431-e4c934a55e0c" class="numbered-list" start="3" dir="auto"><li>藍寶確實有做不好的地方，譬如忘記帶行動月光球、不小心掉落鉛筆導致隊長涉險。</li></ol><ol type="a" id="3f8220e6-7311-80ba-8750-fbfb88d611b8" class="numbered-list" start="4" dir="auto"><li>儘管藍寶不完美，但隊長還是很看重他和愛護他，並且願意幫他把所珍惜的鉛筆搶救回來。</li></ol></li></ol><ol type="1" id="3f8220e6-7311-80f6-a8a3-f4597b63c1eb" class="numbered-list" start="2" dir="auto"><li>幫助學生連結自身生活經驗：<ol type="a" id="3f8220e6-7311-802e-8c44-d7e6ce85e30f" class="numbered-list" start="1" dir="auto"><li>身邊的人可能也會講許多負面批評的話，這些話聽久了可能會覺得自己不重要、不被需要。</li></ol><ol type="a" id="3f8220e6-7311-80cf-8e2a-dadc63ca5312" class="numbered-list" start="2" dir="auto"><li>自己確實也會有做不好的地方，譬如生氣會尖叫打人、需要父母老師一直提醒等等。</li></ol></li></ol><p id="3f8220e6-7311-8097-b709-dd1c2e998123" class="" dir="auto"><strong>投影片內容說明</strong></p><table id="3f9220e6-7311-80fc-a797-d635f134a4b5" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3f9220e6-7311-8088-b355-f45a3664c7bf" dir="ltr"><th id="]]jf" class="simple-table-header-color simple-table-header" style="width:73.65744018554688px"><strong>頁數</strong></th><th id="xR[a" class="simple-table-header-color simple-table-header" style="width:323.6574401855469px"><strong>投影片內容</strong></th><th id="o]:&lt;" class="simple-table-header-color simple-table-header" style="width:491.6574401855469px"><strong>說明</strong></th></tr></thead><tbody><tr id="3f9220e6-7311-803d-b378-dd60170a6f93" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.1</td><td id="xR[a" class="" style="width:323.6574401855469px">歡迎各位太空人回到地球</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8025-a4d8-ca137cbc2a30" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.2</td><td id="xR[a" class="" style="width:323.6574401855469px">聽說你們剛剛拯救了月球，可以告訴我月球發生了什麼事嗎？</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【銜接下一頁】原來如此，烏星雲風暴講了很多批評的話，讓月球最後覺得自己不重要、不被需要，就不發光了。</td></tr><tr id="3f9220e6-7311-80bb-9491-d924787c63ce" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.3</td><td id="xR[a" class="" style="width:323.6574401855469px">影片中月球聽到哪些批評的話，讓它覺得自己不重要呢？</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【銜接下一頁】有時候如果身邊的人不斷告訴我們，你不好，我們可能也會跟月球一樣，開始覺得自己真的不好。</td></tr><tr id="3f9220e6-7311-805a-919f-cd24ea4a7f58" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.4</td><td id="xR[a" class="" style="width:323.6574401855469px">身邊的人有對你說過以下這些話嗎？或是曾經用這些話來形容你？有的請舉手</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-80d3-b226-fe9eec8b18ef" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.5</td><td id="xR[a" class="" style="width:323.6574401855469px">  1. 愛生氣，還會打人跟尖叫<br/>  2. 很不乖，都講不聽<br/>  3. 很笨，簡單的事都做不好<br/>  4. 很膽小，什麼都不敢做<br/>  5. 愛搗蛋、愛惹麻煩</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">  1. 逐項唸出，並逐項邀請學生舉手。<br/>  2. 可依照自己的學生常被講的內容自行調整項目（請同步修改p.29項目）。<br/>【銜接下一頁】<br/>  1. 如果舉手人數多，可以說「哇，你們也跟月球一樣，身邊有很大的烏星雲風暴呢。」<br/>  2. 如果舉手人數不多，可以說「很不錯耶，看起來你們沒有像月球一樣被烏星雲風暴環繞。」</td></tr><tr id="3f9220e6-7311-8096-ad5f-d72ec08b3ba8" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.6</td><td id="xR[a" class="" style="width:323.6574401855469px">如果常常聽到有人這麼說自己，應該也會跟月球一樣，最後就不發光了</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【銜接下一頁】好在最後因為你們鼓勵的話，讓月球又願意再次發光！</td></tr><tr id="3f9220e6-7311-8075-920e-fa201a651174" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.7</td><td id="xR[a" class="" style="width:323.6574401855469px">我也聽說，你們在太空中遇到了稀有的太空寶貝，可以跟我介紹一下他們嗎？</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以追問：<br/>  1. 遇到哪幾隻太空寶貝？<br/>  2. 分別叫做什麼？</td></tr><tr id="3f9220e6-7311-80d3-a279-eaba9671eb7f" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.8</td><td id="xR[a" class="" style="width:323.6574401855469px">（藍寶圖片）</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以追問：<br/>  1. 藍寶是怎麼樣的太空寶貝？<br/>  2. 他的同伴怎麼形容他？<br/>  3. 聽起來他有一些做不好的地方，那他有做得好的地方嗎？</td></tr><tr id="3f9220e6-7311-803d-b8ef-c716223d6cd9" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.9</td><td id="xR[a" class="" style="width:323.6574401855469px">藍寶是被派去出任務的優秀小隊的成員，但他跟月球一樣，覺得自己表現不好、不重要</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8042-908d-c79a18bcb39f" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.10</td><td id="xR[a" class="" style="width:323.6574401855469px">（紅寶圖片）</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以追問：<br/>  1. 紅寶是怎麼樣的太空寶貝？</td></tr><tr id="422220e6-7311-8079-a2f9-c94e8662dbe9" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.11</td><td id="xR[a" class="" style="width:323.6574401855469px">紅寶能力強，勇於表現，是隊長的好幫手，也是團隊中耀眼的那顆星</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以追問：<br/>  1. 你覺得他討厭藍寶嗎，還是其實他也蠻愛護藍寶的？<br/>  2. 你覺得他罵藍寶罵得有道理嗎？<br/>【銜接下一頁】在我們身邊可能都有像紅寶一樣的人，他們會很殘酷的指出我們的缺點跟問題。</td></tr><tr id="3f9220e6-7311-80ca-8bb6-ebab6591b0f3" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.12</td><td id="xR[a" class="" style="width:323.6574401855469px">誰曾經被身邊的人罵，是因為自己確實有做不好的地方？有的請舉手。</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以舉例：跟你說插座很危險不要碰但你還是去碰、在餐廳奔跑結果撞到服務生讓碗盤掉到地上、動手打人讓對方很難過</td></tr><tr id="422220e6-7311-800a-bed4-fbfe070895a8" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.13</td><td id="xR[a" class="" style="width:323.6574401855469px">我們好像跟藍寶一樣，不是那麼完美的人</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8064-843f-fc8aa306b363" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.14</td><td id="xR[a" class="" style="width:323.6574401855469px">（黃寶圖片）</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以追問：<br/>  1. 你覺得隊長認為紅寶和藍寶誰比較重要？你怎麼知道的？<br/>  2. 你會想要有這樣的隊長嗎？為什麼？</td></tr><tr id="422220e6-7311-802e-b20a-fc01e2c85a82" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.15</td><td id="xR[a" class="" style="width:323.6574401855469px">他是可靠的隊長，並且很愛護小隊的兩個成員，他要帶領小隊完成讓月球發光的任務</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8015-a275-fb10d794fa4e" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.16</td><td id="xR[a" class="" style="width:323.6574401855469px">謝謝你們介紹太空寶貝給我認識！</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr></tbody></table><h4 id="3f8220e6-7311-80d6-a402-f2e5371b0482" class="" dir="auto"><strong>【階段二：搭配簡單戲劇介紹復活節】（10-12 mins）</strong></h4><p id="3f8220e6-7311-80e2-ba19-cb71be5c96bf" class="" dir="auto"><strong>階段目標</strong></p><ol type="1" id="3f8220e6-7311-8009-8715-f75b2094ee5c" class="numbered-list" start="1" dir="auto"><li>學生能認知到，耶穌來到世上、死亡、復活不只是別人的故事，而是跟自己有關。</li></ol><ol type="1" id="3f8220e6-7311-80fa-be11-ff94567c56fb" class="numbered-list" start="2" dir="auto"><li>學生能認知到，自己雖然有做不好的地方，但自己在耶穌眼中很珍貴。</li></ol><ol type="1" id="3f8220e6-7311-807c-aa09-fa938a5d5008" class="numbered-list" start="3" dir="auto"><li>學生在生活中如果遇到特別孤單、痛苦、害怕、傷心等處境時，會想起「耶穌已復活，他已戰勝死亡」。</li></ol><p id="3f8220e6-7311-80c6-b384-f4798cff7b84" class="" dir="auto"><strong>投影片內容說明</strong></p><table id="3f9220e6-7311-8083-a7e0-d655e23843e6" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3f9220e6-7311-80d3-b639-eb8869cded98" dir="ltr"><th id="]]jf" class="simple-table-header-color simple-table-header" style="width:73.65744018554688px"><strong>頁數</strong></th><th id="xR[a" class="simple-table-header-color simple-table-header" style="width:323.6574401855469px"><strong>投影片內容</strong></th><th id="o]:&lt;" class="simple-table-header-color simple-table-header" style="width:491.6574401855469px"><strong>說明</strong></th></tr></thead><tbody><tr id="3f9220e6-7311-80d3-b9e6-d4ce68cc46a1" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.17</td><td id="xR[a" class="" style="width:323.6574401855469px">現在想問你們還記不記得剛才搭乘的太空船叫什麼名字？</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">請學生回答。</td></tr><tr id="3f9220e6-7311-80db-a20a-cc4263d94bba" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.18</td><td id="xR[a" class="" style="width:323.6574401855469px">「伊斯特號」</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以追問：<br/>  1. 你們知道為什麼太空船叫做「伊斯特號」嗎？</td></tr><tr id="3f9220e6-7311-80c7-963e-f57d6b634590" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.19</td><td id="xR[a" class="" style="width:323.6574401855469px">「伊斯特」就是Easter，也就是「復活節」的意思</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以追問：<br/>  1. 有人知道「復活節」是什麼嗎？<br/>  2. 是誰復活了？</td></tr><tr id="3f9220e6-7311-80a0-a79d-c449e11b76f3" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.20</td><td id="xR[a" class="" style="width:323.6574401855469px">大約2000年前，在現在以色列的這個地區，有個知名的人，叫做「耶穌」</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】輔助老師A（扮演耶穌）走出來跟大家揮手，像競選人物或偶像明星出場的動作。</td></tr><tr id="3f9220e6-7311-8089-8fe4-c9663256b3f9" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.21</td><td id="xR[a" class="" style="width:323.6574401855469px">他非常厲害。瞎子來了，可以看見。生病的來了，可以痊癒</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】輔助老師B扮演瞎子，被A摸眼睛就看見了；B接著扮演胃痛病人，被A摸了之後就痊癒。搭配主講人說的內容，邊講邊演。</td></tr><tr id="3f9220e6-7311-8049-a874-ea1e51133a30" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.22</td><td id="xR[a" class="" style="width:323.6574401855469px">不只如此，耶穌甚至可以平息大風大浪</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】B扮演大風大浪，A接著伸手對著B比出禁止的手勢，於是B立正站好行舉手禮、恭敬的樣貌，然後B就可以退場。</td></tr><tr id="3f9220e6-7311-806f-b966-f28dbc4e8d22" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.23</td><td id="xR[a" class="" style="width:323.6574401855469px">原來耶穌不是普通人，他是神的兒子</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】A雙手舉高，抬頭望天。</td></tr><tr id="3f9220e6-7311-8000-b580-f266ec850d77" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.24</td><td id="xR[a" class="" style="width:323.6574401855469px">咦，既然耶穌是神的兒子，他不是應該在天上嗎？為什麼卻來到人世間？</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-80b5-b06f-d09a89ca465e" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.25</td><td id="xR[a" class="" style="width:323.6574401855469px">耶穌有一個寶盒，裡面收藏著神最珍惜的東西</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】A拿出寶盒</td></tr><tr id="3f9220e6-7311-8082-91fd-d31b8729e767" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.26</td><td id="xR[a" class="" style="width:323.6574401855469px">這個寶盒裡面裝的，就是耶穌來到人世間的原因</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】A充滿愛的看著寶盒</td></tr><tr id="3f9220e6-7311-8086-8315-fe7102548a11" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.27</td><td id="xR[a" class="" style="width:323.6574401855469px">你覺得寶盒裡裝的是什麼？</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">請學生回答。</td></tr><tr id="3f9220e6-7311-8034-8342-f08c2c54c600" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.28</td><td id="xR[a" class="" style="width:323.6574401855469px">我們來看看寶盒裡裝什麼</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】A打開寶盒，拿出參與活動的學生名單，逐一唸出所有小朋友的名字</td></tr><tr id="3f9220e6-7311-8044-9966-d428120a5576" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.29</td><td id="xR[a" class="" style="width:323.6574401855469px">這時候，有人有意見了！</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】B出場，向A比出禁止手勢打斷發言。</td></tr><tr id="3f9220e6-7311-8095-afe8-dc1624af494e" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.30</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-yellow" data-notion-highlight="yellow">耶穌你有沒有搞錯，這些人怎麼會是你的寶貝？！他們：<br/>  1. 愛生氣，還會打人跟尖叫<br/>  2. 很不乖，都講不聽<br/>  3. 很笨，簡單的事都做不好<br/>  4. 很膽小，什麼都不敢做<br/>  5. 愛搗蛋、愛惹麻煩</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】由B來說出投影片上的台詞，先對著A說「<mark class="highlight-yellow" data-notion-highlight="yellow">耶穌你有沒有搞錯，這些人怎麼會是你的寶貝？！他們：</mark>」，列點項目則是對著學生說，並且用指責的語氣。</td></tr><tr id="3f9220e6-7311-8033-9f10-ea1327e5ffac" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.31</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-yellow" data-notion-highlight="yellow">神喜歡的是好孩子、乖孩子、優秀的孩子！這些人才該出現在你的寶盒裡。</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】由B來說出投影片上的台詞，對著A說，用長輩教訓晚輩的語氣。</td></tr><tr id="3f9220e6-7311-80c4-82ac-e5c7f146890d" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.32</td><td id="xR[a" class="" style="width:323.6574401855469px">不過，耶穌卻有別的看法</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-803b-a4f3-ebd291204a07" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.33</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-teal" data-notion-highlight="teal">每個人都有做得好，跟做的不好的地方。可能有人總是看到你們的不好，但我看見在你們心中有創造力，有善良，有溫柔。</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】由A來說出投影片上的台詞，先對著B說「<mark class="highlight-teal" data-notion-highlight="teal">每個人都有做得好，跟做的不好的地方。</mark>」，接著轉向對學生說「<mark class="highlight-teal" data-notion-highlight="teal">可能有人總是看到你們的不好，但我看見在你們心中有創造力，有善良，有溫柔。</mark>」</td></tr><tr id="3f9220e6-7311-803d-b047-d8087398e0ca" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.34</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-teal" data-notion-highlight="teal">或許你們現在還不夠好，但你們對我來說很重要。就好像藍寶也有做不好的地方，但在隊長眼中，藍寶一樣很重要。</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】由A來說出投影片上的台詞，對學生說。</td></tr><tr id="3f9220e6-7311-8063-b9f4-db524d670594" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.35</td><td id="xR[a" class="" style="width:323.6574401855469px">聽完耶穌這麼說，有人更生氣了！</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】B雙手叉腰，生氣貌。</td></tr><tr id="3f9220e6-7311-80d0-93cf-e235517edf25" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.36</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-yellow" data-notion-highlight="yellow">耶穌！你應該要等這些人先變乖、變好、變優秀，才放進你的寶盒裡。不然大家都調皮搗蛋，都不要乖乖守規矩了呀。</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】由B來說出投影片上的台詞，對著A說，用生氣教訓人的語氣。</td></tr><tr id="422220e6-7311-8079-b16a-ee2d656ade6e" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.37</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-yellow" data-notion-highlight="yellow">神是公正的，不會這麼做！耶穌一定不是神的兒子，而是詐騙集團！假裝自己是神的兒子！</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】由B來說出投影片上的台詞，對學生說。</td></tr><tr id="3f9220e6-7311-807e-8b08-f1f1464fb522" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.38</td><td id="xR[a" class="" style="width:323.6574401855469px">這些憤怒的人於是拿石頭丟耶穌，也有人拿鞭子打耶穌</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】搭配主講人說的內容，邊講邊演。B作勢對A揮拳，A跌坐在地上並順勢把寶盒放地上。接著B作勢用腳踹A，A蜷曲抱頭。</td></tr><tr id="3f9220e6-7311-8000-a779-d11b2720ab5c" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.39</td><td id="xR[a" class="" style="width:323.6574401855469px">最後，他們把耶穌釘在十字架上</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】B把A拎起身來，舉起A的左手並作勢在左手掌釘釘子，再舉起A的右手並作勢在右手掌釘釘子，然後扭頭離開退場。A垂頭、虛弱無力的模樣。</td></tr><tr id="3f9220e6-7311-8032-985b-e150d1f3c0a6" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.40</td><td id="xR[a" class="" style="width:323.6574401855469px">耶穌沒有反抗。他知道自己會遇到這些事，但他還是來到人世間，因為他深愛著寶盒裡的這些人</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】A抬頭注視著學生們。</td></tr><tr id="3f9220e6-7311-80f0-abda-dc74f179fb6e" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.41</td><td id="xR[a" class="" style="width:323.6574401855469px">於是，耶穌死了。死在十字架上</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】A低下頭像斷氣一樣，然後B用黑布把A蓋住。</td></tr><tr id="3f9220e6-7311-80f7-89ef-fce72946dd19" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.42</td><td id="xR[a" class="" style="width:323.6574401855469px">說到「死亡」，你會想到什麼呢？有什麼感受是跟死亡有關？</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">請學生回答。<br/>【銜接下一頁】謝謝大家的分享。</td></tr><tr id="3f9220e6-7311-8005-9853-d2681e104c41" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.43</td><td id="xR[a" class="" style="width:323.6574401855469px">黑暗、恐怖、孤單、寒冷、痛苦、永遠分開、傷心、害怕</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【引導語】說到死亡，我會想到這些感受。<br/>可自行增減本頁所列項目。</td></tr><tr id="3f9220e6-7311-80d3-9bf9-f92191baec76" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.44</td><td id="xR[a" class="" style="width:323.6574401855469px">不過，有時候不一定要有人死掉，你也可能會有前面講的這些感覺</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-80d2-8980-fb41b364aa32" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.45</td><td id="xR[a" class="" style="width:323.6574401855469px">譬如，自己一個人待在一個又黑又暗的地方，不知道會不會有怪物突然出現</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">p.43-46可自行調整為學生們會遇到的處境。</td></tr><tr id="3f9220e6-7311-80cf-a289-efecbf5e61ac" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.46</td><td id="xR[a" class="" style="width:323.6574401855469px">譬如，爸媽經常吵架吵得很兇，我只能躲在旁邊</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8057-9da4-fe0446558be5" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.47</td><td id="xR[a" class="" style="width:323.6574401855469px">譬如，本來很要好的朋友，突然有一天不理我了</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-808a-bde4-f94671bfe168" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.48</td><td id="xR[a" class="" style="width:323.6574401855469px">譬如，每次考試成績都不好，老師於是對我說：「你沒救了。」</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8014-aa5a-d805f0b43f49" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.49</td><td id="xR[a" class="" style="width:323.6574401855469px">如果有些時刻你覺得痛苦、害怕、孤單、傷心、黑暗，就好像被死亡的黑布蓋住一樣，接下來發生的事你就要認真聽了</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-804f-80e7-df6a86b4d244" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.50</td><td id="xR[a" class="" style="width:323.6574401855469px">就在耶穌死後的第三天，大家以為一切都結束了</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8085-9ea0-cead5ff77ce9" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.51</td><td id="xR[a" class="" style="width:323.6574401855469px">但就在那一天，耶穌復活了，他戰勝了死亡</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】A掀開黑布丟在地上，並用腳大力踩住黑布。</td></tr><tr id="422220e6-7311-80ab-b3a5-fc64b7f80856" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.52</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-teal" data-notion-highlight="teal">孩子，不要害怕死亡，因為我比死亡更強大。當你覺得自己好像被黑布蓋住，好像死掉了，我可以幫助你，讓你跟我一樣再次活過來。</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】由A來說出投影片上的台詞，對著學生說，堅定的語氣。說到「<mark class="highlight-teal" data-notion-highlight="teal">我比死亡更強大</mark>」時，可以再次用腳大力踩住黑布。</td></tr><tr id="3f9220e6-7311-80d6-8fe1-d8d2a412e348" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.53</td><td id="xR[a" class="" style="width:323.6574401855469px">耶穌手中依然抱著他的寶盒</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】A拿起放在地上放的寶盒，並微笑看著寶盒。</td></tr><tr id="3f9220e6-7311-80bc-86d9-dcf6ec46cef5" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.54</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-teal" data-notion-highlight="teal">就算別人說「你不重要」、「你不夠好」、「不需要你」，但我認為你值得被愛、被珍惜，我願意為你而死，也為了你再次活過來。</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】由A來說出投影片上的台詞，對著學生說，堅定的語氣。</td></tr><tr id="3f9220e6-7311-80c1-b5b5-dbedc6aa7af5" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.55</td><td id="xR[a" class="" style="width:323.6574401855469px">後來的人把耶穌復活的那一天稱做「復活節」，這一天代表著希望與能力</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【戲劇】主講人講完此頁後，A帶著寶盒退場。</td></tr><tr id="3f9220e6-7311-8024-8912-f3b9ef1377d5" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.56</td><td id="xR[a" class="" style="width:323.6574401855469px">有人還記得剛才闖關的時候，月球的座標是多少嗎？</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8048-b6b8-dc4a496d183d" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.57</td><td id="xR[a" class="" style="width:323.6574401855469px">58.11.25.3</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【銜接下一頁】這其實是一串特別的密碼。</td></tr><tr id="3f9220e6-7311-80c7-bf03-f49916520767" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.58</td><td id="xR[a" class="" style="width:323.6574401855469px"><mark class="highlight-red" data-notion-highlight="red">58</mark>.11.25.3</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【引導語】開頭的58，指的是聖經裡的羅馬書5章8節。</td></tr><tr id="3f9220e6-7311-80a1-9a49-c9dd5b7a4315" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.59</td><td id="xR[a" class="" style="width:323.6574401855469px">上帝對我們顯示了無比的愛：當我們還是罪人的時候，基督已經為我們死了。(羅馬書 5:8)</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【銜接下一頁】這裡的「基督」指的就是耶穌，耶穌在我們還不完美的時候就願意為我們來到世界上，甚至願意為我們死。</td></tr><tr id="3f9220e6-7311-80e4-af21-c236b9938f7f" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.60</td><td id="xR[a" class="" style="width:323.6574401855469px">就好像隊長疼惜愛護不夠好的藍寶，對耶穌來說，不完美的你仍然非常珍貴，他甚至願意為你而死</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-80c0-abb5-f42f7aafb252" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.61</td><td id="xR[a" class="" style="width:323.6574401855469px">我在神眼中很珍貴（大家一起說）</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">邀請學生一起唸。</td></tr><tr id="3f9220e6-7311-807a-9462-cc7a1203aba5" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.62</td><td id="xR[a" class="" style="width:323.6574401855469px">你在神眼中很珍貴（對著旁邊的人說）</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【引導語】你在神眼中很珍貴，你身旁的人在神眼中也很珍貴，所以我們一起對旁邊的人說：「你在神眼中很珍貴」。</td></tr><tr id="3f9220e6-7311-8019-96c2-d89557f513ac" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.63</td><td id="xR[a" class="" style="width:323.6574401855469px">58.<mark class="highlight-red" data-notion-highlight="red">11.25</mark>.3</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【引導語】第二個密碼1125，指的是聖經中的約翰福音11章25節。</td></tr><tr id="3f9220e6-7311-80b2-ab89-e6c6a4f1a303" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.64</td><td id="xR[a" class="" style="width:323.6574401855469px">耶穌說：「我就是復活，就是生命。信我的人，雖然死了，仍然要活著。」(約翰福音 11:25)</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-80b8-b539-fa89d5caefd1" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.65</td><td id="xR[a" class="" style="width:323.6574401855469px">耶穌已復活，他已戰勝死亡（大家一起說）</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">邀請學生一起唸。</td></tr><tr id="3f9220e6-7311-8074-a0bc-de814f6783bf" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.66</td><td id="xR[a" class="" style="width:323.6574401855469px">58.11.25.<mark class="highlight-red" data-notion-highlight="red">3</mark></td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【引導語】最後一個密碼是3，指的是耶穌死亡了3天才復活。</td></tr><tr id="422220e6-7311-80e0-86a1-e41c9b060d17" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.67</td><td id="xR[a" class="" style="width:323.6574401855469px">3指的就是耶穌死後第3天復活</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-8060-a370-d3813619d4bf" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.68</td><td id="xR[a" class="" style="width:323.6574401855469px">如果你在生活中遇到一些事，讓你感覺像是被死亡的黑布蓋住</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr><tr id="3f9220e6-7311-80b4-86f9-f640badc3d17" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.69</td><td id="xR[a" class="" style="width:323.6574401855469px">這時候你可以在心中比一個三，然後在心中說：「耶穌，請幫助我。」</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">可以一邊講一邊用手比一個「三」放在胸口，也可以邀請學生練習一次。</td></tr><tr id="3f9220e6-7311-804b-9461-c58baff89f1e" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.70</td><td id="xR[a" class="" style="width:323.6574401855469px">耶穌會聽見，他也會來幫助你，因為你的名字就在他的寶盒裡</td><td id="o]:&lt;" class="" style="width:491.6574401855469px"></td></tr></tbody></table><h4 id="3f8220e6-7311-80b2-89cb-cafa20faeba5" class="" dir="auto"><strong>【階段三：宣傳教會兒童主日學】（3 mins）</strong></h4><p id="3f9220e6-7311-805c-b028-d57ffbb448a8" class="" dir="auto"><strong>階段目標</strong></p><ol type="1" id="3f9220e6-7311-80d8-aabb-cb1876452975" class="numbered-list" start="1" dir="auto"><li>讓對教會不熟悉的學生能知道教會有兒童主日學可以參加。</li></ol><ol type="1" id="3f8220e6-7311-805e-b548-f177de26d4ec" class="numbered-list" start="2" dir="auto"><li>如果有其他事項要宣布，也可以在這個時間佈達。</li></ol><p id="3f8220e6-7311-80cd-b47a-f0fc3239c48b" class="" dir="auto"><strong>投影片內容說明</strong></p><table id="3f9220e6-7311-803d-8178-e73e85011c85" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="3f9220e6-7311-80e7-ab84-d4e92e77f5c1" dir="ltr"><th id="]]jf" class="simple-table-header-color simple-table-header" style="width:73.65744018554688px"><strong>頁數</strong></th><th id="xR[a" class="simple-table-header-color simple-table-header" style="width:323.6574401855469px"><strong>投影片內容</strong></th><th id="o]:&lt;" class="simple-table-header-color simple-table-header" style="width:491.6574401855469px"><strong>說明</strong></th></tr></thead><tbody><tr id="3f9220e6-7311-80f3-8f55-cc215838f52f" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.71</td><td id="xR[a" class="" style="width:323.6574401855469px">重要事項宣布</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">【引導語】接下來有重要事項宣布。先問大家覺得今天的活動好不好玩呢？如果你覺得很好玩的話，那就要注意聽了！</td></tr><tr id="3f9220e6-7311-8050-abdb-ec2e7b77e727" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.72</td><td id="xR[a" class="" style="width:323.6574401855469px">兒童主日學（請自行填入教會兒主的時間、地點，及其他相關資訊）</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">跟學生們介紹兒主的時間、地點，以及兒主大概在做什麼、有哪些值得學生們期待的內容。</td></tr><tr id="3f9220e6-7311-8097-87fa-e8604aaf9012" dir="ltr"><td id="]]jf" class="" style="width:73.65744018554688px">p.73</td><td id="xR[a" class="" style="width:323.6574401855469px">其他報告事項（請自行填入）</td><td id="o]:&lt;" class="" style="width:491.6574401855469px">若接下來要進行分班手作，可告訴學生接下來要做什麼、分班地點等等。</td></tr></tbody></table><h2 id="3c8220e6-7311-8058-9e63-f0eafdc865a2" class="" dir="auto">分班手作1：《月球燈》</h2><blockquote id="3c8220e6-7311-80cd-8282-fd99e0148427" class="" dir="auto"><strong>預計時間</strong>：30分鐘</blockquote><blockquote id="3df220e6-7311-800d-9ceb-f599816ff34c" class="" dir="auto"><strong>老師人數及任務</strong>：1+2位<ol type="1" id="3df220e6-7311-8023-9fda-eed20a6cc0b1" class="numbered-list" start="1" dir="auto"><li>主帶領老師：1位，講解帶領製作方式。</li></ol><ol type="1" id="3df220e6-7311-809b-b6bc-f6f173a91624" class="numbered-list" start="2" dir="auto"><li>輔助老師：2位，協助學生黏貼燈帶、操作熱融膠、取出輕黏土等。</li></ol></blockquote><blockquote id="40e220e6-7311-80b9-8db9-f6f6adac38d0" class="" dir="auto"><strong>材料預備：</strong>按以下說明預備材料，或可購買材料包。</blockquote><table id="4e9665eb-ea15-440f-984b-78a30cda7178" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="0436313c-f381-462a-bbd4-61bf54064a88" dir="ltr"><th id="Z_aQ" class="simple-table-header-color simple-table-header"><strong>主材料與工具</strong></th><th id="BRwa" class="simple-table-header-color simple-table-header" style="width:254px"><strong>數量與說明</strong></th><th id="lcs:" class="simple-table-header-color simple-table-header" style="width:268px"><strong>替代品</strong></th></tr></thead><tbody><tr id="2b872880-fd4e-4bb5-95e6-047927aefdd2" dir="ltr"><td id="Z_aQ" class="">黑塑膠餐盤</td><td id="BRwa" class="" style="width:254px">一人1個，直徑20-25公分左右。</td><td id="lcs:" class="" style="width:268px">1.用完的膠帶紙捲（其中一面用厚紙板黏貼密封）。<br/>2.圓形平底紙碗或紙餐盒。<br/>3.圓形鐵餅干盒。</td></tr><tr id="d182b26f-6a7c-41ae-a84e-6ca7d1eaf10d" dir="ltr"><td id="Z_aQ" class="">LED燈帶</td><td id="BRwa" class="" style="width:254px">一人1條，以25公分直徑的餐盤計算，需要至少80公分長的燈帶（需有背膠），帶電池盒或USB插頭。</td><td id="lcs:" class="" style="width:268px">LED銅線燈，可按所備容器大小決定燈數與長度。</td></tr><tr id="d1543932-6b05-4479-ae70-a368728ae055" dir="ltr"><td id="Z_aQ" class="">輕黏土</td><td id="BRwa" class="" style="width:254px">以淺色為主。</td><td id="lcs:" class="" style="width:268px"></td></tr><tr id="a83bf7c0-bbaf-48f4-a2f7-0d55ff8bb51a" dir="ltr"><td id="Z_aQ" class="">白膠</td><td id="BRwa" class="" style="width:254px">數瓶。</td><td id="lcs:" class="" style="width:268px"></td></tr><tr id="d5dfa390-f7eb-48c1-87f3-4e7960948ffe" dir="ltr"><td id="Z_aQ" class="">熱熔膠</td><td id="BRwa" class="" style="width:254px">由老師操作，避免小朋友誤觸造成燙傷。</td><td id="lcs:" class="" style="width:268px"></td></tr></tbody></table><table id="7e091164-8eb4-4159-9453-7a09c392e1d2" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="d8094a4b-81fa-41cf-a887-5a900388db5c" dir="ltr"><th id="dLUV" class="simple-table-header-color simple-table-header"><strong>次要材料</strong></th><th id="D|Nm" class="simple-table-header-color simple-table-header" style="width:524px"><strong>數量與說明（可選擇性預備）</strong></th></tr></thead><tbody><tr id="4e702344-3722-4798-afe5-a30e39c2f681" dir="ltr"><td id="dLUV" class="">裝飾材料</td><td id="D|Nm" class="" style="width:524px">太空造型貼紙、小玩具（如：太空船、太空人、造型珠珠等）、石英砂。</td></tr><tr id="626f81dc-5787-4ca9-97c2-aa1fae9c633b" dir="ltr"><td id="dLUV" class="">其他工具</td><td id="D|Nm" class="" style="width:524px">行動電源（點燈測試用）、刷子（小油漆刷或牙刷）、圓形按壓工具（如瓶蓋、紙球）、塑膠蛋糕刀等工具。</td></tr></tbody></table><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3e2220e6-7311-8066-b93c-c1175f43315b" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="3e2220e6-7311-80c8-b1a3-d5c99deae11c" class="" dir="auto"><strong>材料補充說明</strong></p><ol type="1" id="3e2220e6-7311-80b1-bc0c-d041edd54587" class="numbered-list" start="1" dir="auto"><li><strong>小底框：</strong>如選用的底框較小（如膠帶紙捲），可以全部鋪滿輕黏土，變成完整的月球表面。</li></ol><ol type="1" id="3e2220e6-7311-80ea-bd49-c264d6485733" class="numbered-list" start="2" dir="auto"><li><strong>底框太高：</strong>選用的底框邊緣較高時（如紙餐碗），請事先剪短到約2.5-3公分左右，可容納燈帶的高度，也不影響輕黏土的鋪設。</li></ol><ol type="1" id="3e2220e6-7311-8057-a177-e4f0a3eec704" class="numbered-list" start="3" dir="auto"><li><strong>增加附著力</strong>：紙餐碗內層有防水淋膜，為避免白膠乾掉後整片剝落，可在上色前以鋼絲球輕刷底面，增加附著力。</li></ol><ol type="1" id="3e2220e6-7311-80e8-a280-c9104a38d605" class="numbered-list" start="4" dir="auto"><li><strong>預先上色：</strong>底面若非黑色，需提前以黑色壓克力顏料塗黑並風乾；側壁內側切勿上色，避免在黏貼燈帶時漆面脫落使雙面膠失效。</li></ol><ol type="1" id="3e2220e6-7311-8089-83b2-f9cabe422938" class="numbered-list" start="5" dir="auto"><li><strong>LED銅線燈黏貼：</strong>使用雙面膠黏上LED銅線燈後，再用透明膠帶（或白色紙膠帶）黏貼覆蓋住露出來的雙面膠帶。</li></ol><ol type="1" id="3e2220e6-7311-80f7-99f1-c55266bf98ef" class="numbered-list" start="6" dir="auto"><li><strong>電源線走線：</strong>如側框無法切割（如鐵盒蓋），走線最後可將電源線直接跨越到外側，並在內外兩側以泡棉膠帶黏貼固定，最後用電線膠布完整覆蓋即可。</li></ol></div></aside><h3 id="3c8220e6-7311-8001-8ca6-cc440775b523" class="" dir="auto">製作流程</h3><p id="3df220e6-7311-8045-be53-ef18d8bf23a1" class="" dir="auto"><strong>【步驟一：黏貼光源】</strong></p><ol type="1" id="3e2220e6-7311-80f6-882c-d8fb05dc866f" class="numbered-list" start="1" dir="auto"><li>餐盤預先割出小缺口（或用電烙鐵融出凹槽），讓電源線穿出；若有電池盒則黏貼固定在餐盤外側或背面。</li></ol><ol type="1" id="3c8220e6-7311-80b2-a47a-cb8bfbf90a8a" class="numbered-list" start="2" dir="auto"><li>將LED燈帶，從電源連接處沿著餐盤內側圍繞一圈黏好（提醒學生，雙面背膠勿一下子全撕掉，一邊黏一邊撕，才不會纏繞打結）。</li></ol><ol type="1" id="3df220e6-7311-8024-a111-dd14a1623476" class="numbered-list" start="3" dir="auto"><li>剪去尾端多餘的LED燈帶，並用熱熔膠加強固定電源連接處，避免脫落。</li></ol><p id="3df220e6-7311-8061-ba13-e2f1c35582b3" class="" dir="auto"><strong>【步驟二：鋪設月球表面】</strong></p><ol type="1" id="3df220e6-7311-80c5-8dd5-d1a8393f1dea" class="numbered-list" start="1" dir="auto"><li>在餐盤上預計要做出月亮的位置（如上弦月）上厚塗白膠。</li></ol><ol type="1" id="3df220e6-7311-8000-b6d5-ebd625fe757a" class="numbered-list" start="2" dir="auto"><li>取出輕黏土揉勻，平舖在白膠位置，按壓邊緣，讓中間略高於外側，做出月球弧度。</li></ol><p id="3df220e6-7311-803a-8dda-c92a6d363424" class="" dir="auto"><strong>【步驟三：製造效果】</strong></p><ol type="1" id="3df220e6-7311-80a2-9873-d4104d5c3d2b" class="numbered-list" start="1" dir="auto"><li>用手指或工具，在輕黏土上按壓出深淺大小不一的圓形坑洞。</li></ol><ol type="1" id="3df220e6-7311-800d-be0c-ebd9168b583c" class="numbered-list" start="2" dir="auto"><li>用牙刷輕輕按壓做出表面粗糙感；如有預備石英砂，可將其混入白膠後，沾取輕刷在輕黏土上。</li></ol><ol type="1" id="3df220e6-7311-806c-8553-eda08eeea8c3" class="numbered-list" start="3" dir="auto"><li>拿各種小玩具、貼紙等，沾取白膠黏貼在想要的位置上；也可拿其他顏色的輕黏土，捏出各種造型，沾取白膠後貼上。</li></ol><h3 id="3c8220e6-7311-8012-b130-c8c1798700e8" class="" dir="auto">活動結語</h3><p id="3c8220e6-7311-80fe-9a9f-c25dd07cfa66" class="" dir="auto">「月球本身不會發光，雖然他表面坑坑疤疤的，但是只要面向太陽，就能反射出美麗的光芒！而耶穌的復活讓我們知道，不需要變得很完美才能被愛，他的愛照亮我們，使我們也能將溫暖的光，反射給周圍的人！今天晚上打開月球燈，提醒我們自己：在耶穌眼裡，我永遠值得！」</p><h2 id="3c8220e6-7311-80ad-a7a2-ca13d79a5abe" class="" dir="auto">分班手作2：《光碟太空船》</h2><blockquote id="3c8220e6-7311-8018-997c-d53b62e39ef9" class="" dir="auto"><strong>預計時間</strong>：20分鐘</blockquote><blockquote id="3e2220e6-7311-8095-86c6-d50cae0f11ce" class="" dir="auto"><strong>老師人數及任務：</strong>1+2位<ul id="3e2220e6-7311-806f-a37f-e2d59bdea1c8" class="bulleted-list" dir="auto"><li style="list-style-type:disc">主帶領老師：1位，負責講解並帶領製作。</li></ul><ul id="3e2220e6-7311-806b-a148-cd46c3c011e0" class="bulleted-list" dir="auto"><li style="list-style-type:disc">輔助老師：2位，操作熱熔膠槍，協助學生黏貼膠帶或幫氣球打氣。</li></ul></blockquote><blockquote id="40e220e6-7311-80ff-9f85-c123449f3743" class="" dir="auto"><strong>材料預備：</strong>按以下說明預備材料。</blockquote><table id="ab9aaf78-781e-467d-a6a4-bc2768f5ad36" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="de6d4f48-67b9-4c04-900b-d38258cc9716" dir="ltr"><th id="yIf]" class="simple-table-header-color simple-table-header"><strong>主材料與工具</strong></th><th id="u@IA" class="simple-table-header-color simple-table-header" style="width:163.35000610351562px"><strong>數量與說明</strong></th><th id="NrFS" class="simple-table-header-color simple-table-header" style="width:277.5500030517578px"><strong>替代品</strong></th></tr></thead><tbody><tr id="9fa78f06-500c-45fb-ad34-8d3b2335dd31" dir="ltr"><td id="yIf]" class="">珍珠奶茶粗吸管</td><td id="u@IA" class="" style="width:163.35000610351562px">一人1支。</td><td id="NrFS" class="" style="width:277.5500030517578px">寶特瓶及瓶蓋，或推拉式吸嘴蓋。</td></tr><tr id="f04c1686-fd04-48b1-8ac0-4c67e761c675" dir="ltr"><td id="yIf]" class="">廢棄光碟片</td><td id="u@IA" class="" style="width:163.35000610351562px">一人1片。</td><td id="NrFS" class="" style="width:277.5500030517578px"></td></tr><tr id="3fcb9bb1-5190-4f5d-bf7c-f227663810bc" dir="ltr"><td id="yIf]" class="">電線絕緣膠布</td><td id="u@IA" class="" style="width:163.35000610351562px">黏貼吸管用。</td><td id="NrFS" class="" style="width:277.5500030517578px"></td></tr><tr id="04ae7911-1699-46f0-b931-a02575c1fb8e" dir="ltr"><td id="yIf]" class="">氣球</td><td id="u@IA" class="" style="width:163.35000610351562px">9-10吋，一人1顆。</td><td id="NrFS" class="" style="width:277.5500030517578px"></td></tr><tr id="90e92f99-8d77-4db4-bbe6-4b749e66b323" dir="ltr"><td id="yIf]" class="">打氣筒</td><td id="u@IA" class="" style="width:163.35000610351562px">2-3支。</td><td id="NrFS" class="" style="width:277.5500030517578px"></td></tr></tbody></table><table id="e4d81629-53e3-4f01-a769-bf957043ec4d" class="simple-table" dir="ltr"><thead class="simple-table-header"><tr id="9a9b88e3-5443-40fa-83d7-f497f6fff9b0" dir="ltr"><th id="Pmgt" class="simple-table-header-color simple-table-header"><strong>次要材料</strong></th><th id="pq&gt;&lt;" class="simple-table-header-color simple-table-header" style="width:443px"><strong>數量與說明（可選擇性預備）</strong></th></tr></thead><tbody><tr id="94ad26a7-5620-485b-a88c-6787c150ecf5" dir="ltr"><td id="Pmgt" class="">裝飾材料</td><td id="pq&gt;&lt;" class="" style="width:443px">奇異筆、各式貼紙（太空造型貼紙、圓點貼紙、寶石貼紙或其他圖案貼紙）。</td></tr><tr id="2257f71f-43d2-453d-bb7d-536f92da41c9" dir="ltr"><td id="Pmgt" class="">其他工具</td><td id="pq&gt;&lt;" class="" style="width:443px">熱熔槍（由老師操作，避免小朋友誤觸造成燙傷）。</td></tr></tbody></table><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="3e2220e6-7311-8099-a908-c54e436eee18" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="3e2220e6-7311-80f9-a675-d1d57c93c42a" class="" dir="auto"><strong>吸管替代品說明：</strong></p><ol type="1" id="3e2220e6-7311-80e6-84a7-c91b16a83baa" class="numbered-list" start="1" dir="auto"><li><strong>寶特瓶及瓶蓋：</strong>預先將寶特瓶口（含瓶蓋）切下，並在瓶蓋上打一個洞，瓶口朝上，將瓶身切口處黏貼至CD光碟片上。</li></ol><ol type="1" id="3e2220e6-7311-8086-af36-e5b4d1d432c7" class="numbered-list" start="2" dir="auto"><li><strong>拉帽式瓶蓋：</strong>或「拉拔瓶蓋／推拉式吸嘴蓋」，常見於運動用直飲瓶；黏貼時吸嘴朝上，底端黏貼在CD光碟片上使用。</li></ol><ol type="1" id="3e2220e6-7311-80a9-bebe-dd53b96d9157" class="numbered-list" start="3" dir="auto"><li><strong>注意：</strong>此兩種材料均使用熱熔膠黏貼；氣球不用黏粗吸管，可直接充氣，即可套上啟動太空船。</li></ol></div></aside><h3 id="3c8220e6-7311-8084-b4f7-f147293843a7" class="" dir="auto">活動流程</h3><p id="3df220e6-7311-80b3-9549-ed2135f68717" class="" dir="auto"><strong>【步驟一：太空船底盤製作】</strong></p><ol type="1" id="3c8220e6-7311-808f-b3c6-cde6ad50629c" class="numbered-list" start="1" dir="auto"><li>裝飾光碟：（此步驟可省略）在有印刷的那一面以奇異筆彩繪，或貼上造型貼紙裝飾。</li></ol><ol type="1" id="3df220e6-7311-807e-8331-e02b28a9171e" class="numbered-list" start="2" dir="auto"><li>黏貼吸管：<ol type="a" id="3e2220e6-7311-80c5-a684-faff26415d34" class="numbered-list" start="1" dir="auto"><li>將粗吸管剪下一段（約5-6公分），底部剪開4-6刀使吸管呈光芒放射花瓣狀。</li></ol><ol type="a" id="3df220e6-7311-8017-85c9-d64847e96ffa" class="numbered-list" start="2" dir="auto"><li>將吸管花瓣打開平壓垂直黏貼（可用雙面膠稍微固定）於光碟孔洞中心位置（印刷面朝上）。</li></ol><ol type="a" id="3df220e6-7311-804e-bd73-d990ba4250aa" class="numbered-list" start="3" dir="auto"><li>用電線膠布沿著吸管周圍進行纏繞黏貼，使其密封不漏氣。</li></ol></li></ol><ol type="1" id="3e2220e6-7311-803a-bb84-e96754b6ecb8" class="numbered-list" start="3" dir="auto"><li>注意：布置光碟或黏貼吸管時，都不可黏到光碟光滑面（無印刷面）。</li></ol><p id="3df220e6-7311-8080-8249-e6456936dc47" class="" dir="auto"><strong>【步驟二：氣球動力製作】</strong></p><ol type="1" id="409220e6-7311-80ae-9821-d2f5eca7a9f9" class="numbered-list" start="1" dir="auto"><li>再剪下一段粗吸管，長度約5公分。</li></ol><ol type="1" id="3df220e6-7311-8082-9dcb-dd8a3fa1bc4b" class="numbered-list" start="2" dir="auto"><li>取大氣球，未吹氣的狀態下套入粗吸管（約2公分深），再用電線膠布（或橡皮筋）纏繞密封，使其不漏氣。</li></ol><ol type="1" id="3df220e6-7311-8084-950b-e82dc155c6c1" class="numbered-list" start="3" dir="auto"><li>將吸管下方開口處剪一刀約1.5公分，使剪開的兩面稍微重疊，用透明膠帶固定，使其口徑略小於原來吸管口徑。</li></ol><p id="3df220e6-7311-80e3-a726-eaff7b1b9d3f" class="" dir="auto"><strong>【步驟三：組裝並啟動】</strong></p><ol type="1" id="3df220e6-7311-806e-ae64-db7bfa4ffab4" class="numbered-list" start="1" dir="auto"><li>使用打氣筒將氣球充氣後，在氣球頸部轉兩圈，再用手輕輕捏住，使其不鬆脫漏氣。</li></ol><ol type="1" id="3df220e6-7311-8063-aa9d-f2d3db8ac808" class="numbered-list" start="2" dir="auto"><li>將縮小口徑的氣球吸管，旋轉插進光碟底座的吸管中，務必插緊約1.5公分。</li></ol><ol type="1" id="3df220e6-7311-800a-8ac5-eb27012354dc" class="numbered-list" start="3" dir="auto"><li>將光碟平放在光滑的桌面或地板上，鬆開捏住氣球的手指，空氣衝出就會使太空船懸浮移動。</li></ol><ol type="1" id="3e2220e6-7311-8099-af9e-db374b923bb6" class="numbered-list" start="4" dir="auto"><li>注意：盡量讓氣球保持直立，避免倒下堵住出風口。</li></ol><h3 id="3c8220e6-7311-8015-84ba-e3c329058067" class="" dir="auto">活動結語</h3><p id="3e2220e6-7311-8053-87fb-d4b069c839e3" class="" dir="auto">「就像月亮沒辦法靠自己發光一樣，這艘太空船，如果只靠自己是沒有辦法移動的，但是有了空氣，就能夠漂浮啟動，快速飛行！</p><p id="3e2220e6-7311-809b-bc67-d2317857e0d7" class="" dir="auto">光碟片自己動不了，需要看不見的空氣才能推動它！我們也是一樣，雖然我們不完美，也常常軟弱犯錯，但是靠著耶穌復活的愛，我們就能有源源不絕的動力繼續前進！」</p><p id="3fb220e6-7311-8000-aac4-e3a02f3d3008" class="" dir="auto">
+</p></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>

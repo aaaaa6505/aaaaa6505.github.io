@@ -1,0 +1,96 @@
+{
+  "source_file": "復活號2027 3c8220e67311808fa5d6f9cb2445f6a3.html",
+  "original_top_level_blocks": 259,
+  "original_text_chars": 18388,
+  "major_sections": [
+    {
+      "id": "overview",
+      "name": "教案架構",
+      "subsection_count": 0,
+      "subsections": []
+    },
+    {
+      "id": "files",
+      "name": "檔案清單",
+      "subsection_count": 0,
+      "subsections": []
+    },
+    {
+      "id": "intro",
+      "name": "教案介紹",
+      "subsection_count": 4,
+      "subsections": [
+        "用一場太空冒險，帶社區孩子走進教會",
+        "為什麼設計「復活號」？",
+        "這套教案適合你嗎？",
+        "活動總覽及說明"
+      ]
+    },
+    {
+      "id": "planning",
+      "name": "活動籌備",
+      "subsection_count": 4,
+      "subsections": [
+        "活動前",
+        "活動中",
+        "活動後",
+        "主要任務人力配置表"
+      ]
+    },
+    {
+      "id": "warmup",
+      "name": "報到與暖身",
+      "subsection_count": 3,
+      "subsections": [
+        "早鳥遊戲：《能源球預備》",
+        "默契建立：《太空船守則》",
+        "暖身遊戲：《無重力練習》"
+      ]
+    },
+    {
+      "id": "adventure",
+      "name": "沉浸式闖關",
+      "subsection_count": 7,
+      "subsections": [
+        "影片１：《太空船出發》",
+        "闖關活動１：《找出座標》",
+        "影片２：《能量危機》",
+        "闖關活動２：《能量補充》",
+        "影片３：《風暴來襲》",
+        "闖關活動3：《驅散烏星雲．點亮月球》",
+        "影片４：《你很重要》"
+      ]
+    },
+    {
+      "id": "easter",
+      "name": "復活節信息",
+      "subsection_count": 1,
+      "subsections": [
+        "復活節信息及兒主宣傳"
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "分班手作",
+      "subsection_count": 2,
+      "subsections": [
+        "分班手作1：《月球燈》",
+        "分班手作2：《光碟太空船》"
+      ]
+    }
+  ],
+  "source_tables": 18,
+  "source_checkboxes": 29,
+  "source_images": 1,
+  "source_local_files": [
+    "%E5%A4%AA%E7%A9%BA%E8%88%B9%E5%AE%88%E5%89%871110.pdf",
+    "%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%851.pdf",
+    "%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%852_Rev_1103.pdf",
+    "%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%853.pdf",
+    "%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%97%96%E9%97%9C-%E5%A4%AA%E7%A9%BA%E4%B9%8B%E6%97%854_Rev_1013.pdf",
+    "%E5%BE%A9%E6%B4%BB%E7%AF%80%E4%BF%A1%E6%81%AF%E5%8F%8A%E5%85%92%E4%B8%BB%E5%AE%A3%E5%82%B3_Rev_1124.pdf"
+  ],
+  "source_missing_images": [
+    "%E5%BE%A9%E6%B4%BB%E8%99%9F%E6%95%99%E6%A1%88%E8%A6%8F%E5%8A%83_%E6%9E%B6%E6%A7%8B_1015.jpg"
+  ]
+}
