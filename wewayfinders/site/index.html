@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>復活號｜給中小型教會的半天復活節活動</title>
+  <meta name="description" content="用一場太空冒險，帶社區孩子走進教會。4 位老師就能舉辦的半天復活節活動教材，道具好取得、附件隨印隨用。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400..900&family=Huninn&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <!-- 開場：KV 先隱藏，等太空船飛完再出現（減少動態效果時不隱藏） -->
+  <script>if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('kv-wait');</script>
+  <script src="main.js" defer></script>
+</head>
+<body class="page-home">
+  <!-- 圖示 sprite（currentColor） -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="M12 1.5Q13.8 10.2 22.5 12Q13.8 13.8 12 22.5Q10.2 13.8 1.5 12Q10.2 10.2 12 1.5Z" fill="currentColor"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="M6 12.5l4 4L18 8" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="container-wide header-inner">
+      <a class="brand" href="index.html" aria-label="復活號 首頁">
+        <img src="assets/img/logo-fuhuohao.png" alt="復活號" width="600" height="270">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="開啟選單">
+        <svg class="icon-when-closed" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon-when-open" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <nav class="site-nav" id="site-menu" aria-label="主選單">
+        <ul class="nav-list">
+          <li class="nav-item has-sub is-current">
+            <a class="nav-link" href="index.html" aria-current="page">復活號</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-home"><svg aria-hidden="true"><use href="#icon-down"/></svg><span class="visually-hidden">展開「復活號」子選單</span></button>
+            <ul class="sub-menu" id="sub-home">
+              <li><a href="index.html#pain">痛點共鳴</a></li>
+              <li><a href="index.html#story">伊斯特號故事介紹</a></li>
+              <li><a href="index.html#inside">教案裡面包含什麼</a></li>
+              <li><a href="index.html#pricing">價格方案</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-sub">
+            <a class="nav-link" href="about.html">關於我們</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-about"><svg aria-hidden="true"><use href="#icon-down"/></svg><span class="visually-hidden">展開「關於我們」子選單</span></button>
+            <ul class="sub-menu" id="sub-about">
+              <li><a href="about.html#mission">理念</a></li>
+              <li><a href="about.html#team">團隊</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="articles.html">教學錦囊</a></li>
+          <li class="nav-item has-sub">
+            <button class="nav-link sub-toggle sub-toggle--label" type="button" aria-expanded="false" aria-controls="sub-more">更多<svg aria-hidden="true"><use href="#icon-down"/></svg></button>
+            <ul class="sub-menu" id="sub-more">
+              <li><a href="faq.html">常見問題</a></li>
+              <li><a href="contact.html">聯絡我們</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <!-- TODO(待確認): 加入會員、登入的連結目標 -->
+          <a class="btn btn-primary btn-sm" href="#" data-soon="會員註冊即將開放">加入會員</a>
+          <a class="nav-login" href="#" data-soon="會員登入即將開放">登入</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- Hero -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <svg class="hero-blob" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M1040 0H1440V900H0V760C140 700 230 600 360 590C520 578 600 690 780 650C960 610 950 470 1060 380C1170 290 1240 330 1300 220C1350 130 1250 60 1040 0Z"/></svg>
+      <img class="deco deco-c deco--hero-helmet" src="assets/deco/color-08-helmet.png" alt="" aria-hidden="true" width="344" height="360">
+      <span class="deco deco-m m-galaxy deco--hero-galaxy" aria-hidden="true"></span>
+      <span class="deco deco-m m-meteor tint-purple deco--hero-meteor" aria-hidden="true"></span>
+
+      <div class="container-wide hero-inner">
+        <div class="hero-media hero-media--kv">
+          <img src="assets/img/easter-badge.png" alt="復活號主視覺：紫色月亮上寫著黃色的「EASTER」字樣，四周點綴星星" width="400" height="251" fetchpriority="high">
+        </div>
+        <div class="hero-copy">
+          <p class="tag hero-eyebrow">一個讓孩子想玩再玩的企劃</p>
+          <h1 class="hero-title" id="hero-title"><span>今年復活節，活動籌備</span><span>不必再從零開始</span></h1>
+          <p class="hero-lead">給中小型教會的半天復活節活動。沉浸式闖關，故事影片，兒童信息，我們都為你準備好了。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#join"><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>加入會員免費試看</a>
+            <a class="btn btn-secondary" href="#inside">了解教材</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 開場太空船（JS 依視窗大小計算弧線路徑；減少動態效果時不顯示） -->
+      <svg class="ship-trail" aria-hidden="true" focusable="false"><path/></svg>
+      <img class="ship" src="assets/img/spaceship.png" alt="" aria-hidden="true" width="600" height="487">
+    </section>
+
+    <!-- 任務 01：痛點共鳴 -->
+    <section id="pain" class="section section--white pain" aria-labelledby="pain-title">
+      <svg class="wave wave--a" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 120V70C240 10 480 0 720 40S1200 110 1440 40V120Z"/></svg>
+      <img class="deco deco-c deco--pain-earth" src="assets/deco/color-05-earth.png" alt="" aria-hidden="true" width="360" height="353">
+      <span class="deco deco-m m-earth deco--pain-earth2" aria-hidden="true"></span>
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow">任務 01</p>
+          <h2 class="section-title" id="pain-title">辦復活節活動時，<br class="br-sm">你是不是也遇過這些難題？</h2>
+        </header>
+        <ul class="pain-list" role="list">
+          <li class="pain-item reveal">
+            <img class="pain-art" src="assets/img/pain-1.png" alt="" width="150" height="196" loading="lazy">
+            <h3>不知道怎麼設計，才能吸引社區孩子</h3>
+            <p>想走進社區，卻不確定第一次來教會的孩子會喜歡什麼樣的活動。</p>
+          </li>
+          <li class="pain-item reveal">
+            <img class="pain-art" src="assets/img/pain-2.png" alt="" width="127" height="207" loading="lazy">
+            <h3>籌備壓力大，同工又不夠</h3>
+            <p>每位同工都身兼數職，很難再從零設計一整場活動，需要拿來就能用、又真的好玩的內容。</p>
+          </li>
+          <li class="pain-item reveal">
+            <img class="pain-art" src="assets/img/pain-3.png" alt="" width="170" height="118" loading="lazy">
+            <h3>活動結束，就和孩子斷了線</h3>
+            <p>外展活動辦完，孩子卻不知道星期天還能再來，和兒童主日學接不起來。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 任務 02：伊斯特號故事介紹 -->
+    <section id="story" class="section section--pink story" aria-labelledby="story-title">
+      <svg class="wave wave--b" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 120V30C320 110 560 120 820 80S1260 0 1440 50V120Z"/></svg>
+      <img class="deco deco-c deco--story-nebula" src="assets/deco/color-04-nebula-storm.png" alt="" aria-hidden="true" width="360" height="342">
+      <img class="deco deco-c deco--story-moon" src="assets/deco/color-03-evil-moon-grin.png" alt="" aria-hidden="true" width="360" height="355">
+      <span class="deco deco-m m-meteor2 deco--story-meteor" aria-hidden="true"></span>
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-intro reveal">
+            <header class="section-head">
+              <p class="eyebrow">任務 02</p>
+              <h2 class="section-title" id="story-title">伊斯特號故事介紹</h2>
+              <p class="section-sub">教材特色</p>
+            </header>
+            <p class="story-text">復活號是天路尋航為教會設計的半天復活節活動教材。孩子們會登上「伊斯特號」太空船，展開一趟繞月之旅；在遊戲和闖關之間，他們會聽見一個好消息：不需要很完美，在耶穌眼中，你永遠值得被愛。</p>
+          </div>
+
+          <article class="feature feature--1 reveal">
+            <div class="feature-media">
+              <img src="assets/img/feature-balloon.jpg" alt="教會教室裡，孩子們和老師圍成一圈，手拉彩色布條、合力托著藍色和黃色的氣球" width="1600" height="893" loading="lazy">
+            </div>
+            <div class="feature-body">
+              <h3 class="tag feature-tag">能吸引社區孩子</h3>
+              <p>以太空冒險貫穿整場活動，從報到時的早鳥遊戲到沉浸式闖關，第一次來教會的孩子也能馬上投入。很適合讓主日學的孩子邀請同學一起來。</p>
+            </div>
+          </article>
+
+          <article class="feature feature--2 reveal">
+            <div class="feature-media">
+              <img src="assets/img/feature-solo.jpg" alt="一位女孩拿著紙扇用力搧風，開心地參與闖關遊戲" width="1600" height="893" loading="lazy">
+            </div>
+            <div class="feature-body">
+              <h3 class="tag feature-tag">好籌備，同工好上手</h3>
+              <p>4 位主責老師即可舉辦。氣球、紙杯、扇子、毛巾，道具在一般賣場就買得到，附件隨印隨用，還附上從活動前一個月到前一天的準備清單。</p>
+            </div>
+          </article>
+
+          <article class="feature feature--3 reveal">
+            <div class="feature-media">
+              <img src="assets/img/feature-kids.jpg" alt="孩子們坐在電視前，興奮地高舉雙手搶答，螢幕上是太空主題的活動畫面" width="1600" height="893" loading="lazy">
+            </div>
+            <div class="feature-body">
+              <h3 class="tag feature-tag">滿滿的福音信息</h3>
+              <p>月球不會自己發光，坑坑疤疤的表面卻能反射陽光。孩子從這個畫面明白：耶穌的愛照亮我們，我們也能把光帶給身邊的人。活動最後介紹復活節並邀請孩子參加兒童主日學，讓這一天成為下一次見面的開始。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 任務 03：教案裡面包含什麼 -->
+    <section id="inside" class="section section--bg inside" aria-labelledby="inside-title">
+      <svg class="wave wave--c" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 120V60C360 0 1080 0 1440 60V120Z"/></svg>
+      <img class="deco deco-c deco--inside-meteor" src="assets/deco/color-06-meteorite.png" alt="" aria-hidden="true" width="360" height="343">
+      <span class="deco deco-m m-rocket deco--inside-rocket" aria-hidden="true"></span>
+      <span class="deco deco-m m-helmet tint-purple deco--inside-helmet" aria-hidden="true"></span>
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow">任務 03</p>
+          <h2 class="section-title" id="inside-title">教案裡面包含什麼？</h2>
+          <p class="section-sub">教材預覽</p>
+        </header>
+
+        <!-- 教材播放器：左側試玩影片、右側上鎖章節 -->
+        <div class="player reveal">
+          <div class="console-bar" aria-hidden="true">
+            <span class="console-dots"><i></i><i></i><i></i></span>
+            <span class="console-label">復活號 教材預覽</span>
+          </div>
+          <div class="player-body">
+            <div class="video-col">
+              <div class="video-frame">
+                <video controls playsinline preload="metadata" poster="assets/video/trial-poster.jpg" aria-label="復活號試玩影片">
+                  <source src="assets/video/trial.mp4" type="video/mp4">
+                  你的瀏覽器不支援影片播放。
+                </video>
+              </div>
+              <a class="btn btn-secondary video-cta" href="#preview-content"><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>免費試看部分內容</a>
+            </div>
+            <div class="chapters-panel">
+              <h3>完整教案章節</h3>
+              <!-- TODO(待確認): 加入會員後可試看的章節範圍 -->
+              <p class="chapters-note">購買教材後可閱讀全部章節。<span class="pending">〔待確認：加入會員後可試看的章節範圍〕</span></p>
+              <ul class="chapter-list" role="list">
+                <li><a class="chapter-link" href="#join" aria-label="教會同工準備包，需加入會員"><span class="chip">準備</span><span class="chapter-name">教會同工準備包</span><span class="chapter-time">活動前一個月起</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+                <li><a class="chapter-link" href="#join" aria-label="早鳥遊戲《能源球預備》，需加入會員"><span class="chip">遊戲</span><span class="chapter-name">早鳥遊戲《能源球預備》</span><span class="chapter-time">30 分鐘</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+                <li><a class="chapter-link" href="#join" aria-label="默契建立《太空船守則》，需加入會員"><span class="chip">默契</span><span class="chapter-name">默契建立《太空船守則》</span><span class="chapter-time">10 分鐘</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+                <li><a class="chapter-link" href="#join" aria-label="暖身遊戲《無重力練習》，需加入會員"><span class="chip">遊戲</span><span class="chapter-name">暖身遊戲《無重力練習》</span><span class="chapter-time">15–20 分鐘</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+                <li><a class="chapter-link" href="#join" aria-label="闖關活動 1《找出座標》，需加入會員"><span class="chip">闖關</span><span class="chapter-name">闖關活動 1《找出座標》</span><span class="chapter-time">13 分鐘</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+                <li><a class="chapter-link" href="#join" aria-label="闖關活動 2《能量補充》，需加入會員"><span class="chip">闖關</span><span class="chapter-name">闖關活動 2《能量補充》</span><span class="chapter-time">15–20 分鐘</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+                <li><a class="chapter-link" href="#join" aria-label="闖關活動 3《驅散烏星雲．點亮月球》，需加入會員"><span class="chip">闖關</span><span class="chapter-name">闖關活動 3《驅散烏星雲．點亮月球》</span><span class="chapter-time">10–15 分鐘</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+                <li><a class="chapter-link" href="#join" aria-label="分班手作 1《月球燈》，需加入會員"><span class="chip">手作</span><span class="chapter-name">分班手作 1《月球燈》</span><span class="chapter-time">30 分鐘</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+                <li><a class="chapter-link" href="#join" aria-label="分班手作 2《光碟太空船》，需加入會員"><span class="chip">手作</span><span class="chapter-name">分班手作 2《光碟太空船》</span><span class="chapter-time">20 分鐘</span><svg class="chapter-lock" aria-hidden="true"><use href="#icon-lock"/></svg></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 免費試閱：教案說明＋活動總覽（文字沿用 ref） -->
+        <div id="preview-content" class="free-preview">
+          <div class="free-head reveal">
+            <span class="tag">免費試閱</span>
+            <h3>教案說明與活動總覽</h3>
+          </div>
+
+          <div class="split free-group reveal">
+            <p class="split-label">教案說明</p>
+            <div class="free-body card">
+              <h4>用一場太空冒險，帶社區孩子走進教會</h4>
+              <dl class="outline-dl">
+                <div><dt>學生人數</dt><dd>6～20人</dd></div>
+                <div><dt>年齡層</dt><dd>幼兒園～小學四年級（教會可自行另作調整）</dd></div>
+                <div><dt>活動時間</dt><dd>1.5～2小時，可另外擴充為3小時</dd></div>
+                <div><dt>空間需求</dt><dd>一個可以播放影片的主要活動空間</dd></div>
+                <div><dt>特色</dt><dd><strong>低準備：</strong>4位主責老師即可舉辦，活動道具好取得，附件隨印隨用。<br><strong>高外展：</strong>活動設計適合第一次來教會的孩子，可以讓主日學學生邀請同學參加。</dd></div>
+              </dl>
+
+              <h4>為什麼設計「復活號」？</h4>
+              <div class="prose">
+                <p>很多教會想走進社區，卻不知道該從哪裡開始。</p>
+                <p>「復活號」希望讓教會不必從零開始設計，只需要邀請孩子、準備空間與同工，就能帶孩子完成一趟特別的復活節旅程。</p>
+                <p><strong>你不需要是一間很大的教會，也不需要準備一場很複雜的活動。</strong></p>
+              </div>
+
+              <h4>這套教案適合你嗎？</h4>
+              <ul class="check-list" role="list">
+                <li><span class="check" aria-hidden="true"><svg><use href="#icon-check"/></svg></span><span>想邀請社區孩子第一次來教會</span></li>
+                <li><span class="check" aria-hidden="true"><svg><use href="#icon-check"/></svg></span><span>想舉辦復活節外展活動</span></li>
+                <li><span class="check" aria-hidden="true"><svg><use href="#icon-check"/></svg></span><span>教會人力有限</span></li>
+                <li><span class="check" aria-hidden="true"><svg><use href="#icon-check"/></svg></span><span>不希望需要大量場地布置</span></li>
+                <li><span class="check" aria-hidden="true"><svg><use href="#icon-check"/></svg></span><span>希望活動「好玩」但仍然能傳遞復活節信息</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="split free-group reveal">
+            <p class="split-label">活動總覽</p>
+            <div class="free-body card">
+              <h4>活動總覽及說明</h4>
+              <table class="overview-table">
+                <caption class="visually-hidden">活動總覽及說明</caption>
+                <thead>
+                  <tr><th scope="col">時間</th><th scope="col">活動</th><th scope="col">說明</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="時間">30 分鐘</td>
+                    <th scope="row" data-label="活動">報到時間的早鳥遊戲</th>
+                    <td data-label="說明">學生報到完後可帶過去玩遊戲，讓早到的學生不會坐等活動開始。遊戲設計為隨到隨加入。<br><span class="plan-mark">【替代方案】</span>吃點心、玩玩具</td>
+                  </tr>
+                  <tr>
+                    <td data-label="時間">10 分鐘</td>
+                    <th scope="row" data-label="活動">開場及團體規則建立</th>
+                    <td data-label="說明"><span class="plan-mark">【擴充方案】</span>教會也可自行加入詩歌、唱跳時間</td>
+                  </tr>
+                  <tr>
+                    <td data-label="時間">15–20 分鐘</td>
+                    <th scope="row" data-label="活動">暖身遊戲</th>
+                    <td data-label="說明">暖身遊戲結束後可安排時間讓學生去上廁所。</td>
+                  </tr>
+                  <tr>
+                    <td data-label="時間">60 分鐘</td>
+                    <th scope="row" data-label="活動">沉浸式闖關</th>
+                    <td data-label="說明">影片、闖關穿插進行。若有兩個空間可使用，可以大空間進行活動、小空間放椅子看影片，若只有一個空間，看影片時可以讓學生坐在地上。</td>
+                  </tr>
+                  <tr>
+                    <td data-label="時間">10 分鐘</td>
+                    <th scope="row" data-label="活動">介紹復活節 &amp; 宣傳兒主</th>
+                    <td data-label="說明">可視教會自身情況決定此階段結束後進行分班手作，或由家長接回。等待家長接回時間可以讓學生吃點心、玩玩具。</td>
+                  </tr>
+                  <tr>
+                    <td data-label="時間">40–60 分鐘</td>
+                    <th scope="row" data-label="活動">分班手作（擴充活動）</th>
+                    <td data-label="說明"><span class="plan-mark">【替代方案】</span>音樂、烘焙、花藝、攝影或其它教會本身有專長的項目</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="free-more reveal">
+            <p>想看每個活動的情境台詞、遊戲步驟與道具清單嗎？</p>
+            <a class="btn btn-primary" href="#join"><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>加入會員免費試看</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 任務 04：價格方案 -->
+    <section id="pricing" class="section section--white pricing" aria-labelledby="pricing-title">
+      <svg class="wave wave--a" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 120V40C200 100 520 110 760 70S1200 0 1440 60V120Z"/></svg>
+      <img class="deco deco-c deco--pricing-portal" src="assets/deco/color-07-space-portal.png" alt="" aria-hidden="true" width="360" height="358">
+      <span class="deco deco-m m-galaxy tint-purple deco--pricing-galaxy" aria-hidden="true"></span>
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow">任務 04</p>
+          <h2 class="section-title" id="pricing-title">價格方案</h2>
+          <p class="section-sub">同一套教材，越早購買越優惠</p>
+        </header>
+
+        <ol class="price-list reveal" role="list">
+          <li class="price-card" data-start="2027-01-01" data-end="2027-02-01" data-soon-label="1/1 開跑">
+            <p class="price-status"><span class="status-badge">即將開始</span></p>
+            <h3 class="price-name">早早鳥</h3>
+            <p class="price-period"><span class="visually-hidden">購買期間：</span>2027/1/1～1/31</p>
+            <p class="price-amount"><span class="price-cur">NT$</span><span class="price-num">2,199</span></p>
+            <p class="price-save">比原價省 NT$551</p>
+          </li>
+          <li class="price-card" data-start="2027-02-01" data-end="2027-03-01">
+            <p class="price-status"><span class="status-badge">即將開始</span></p>
+            <h3 class="price-name">早鳥</h3>
+            <p class="price-period"><span class="visually-hidden">購買期間：</span>2027/2/1～2/28</p>
+            <p class="price-amount"><span class="price-cur">NT$</span><span class="price-num">2,475</span></p>
+            <p class="price-save">比原價省 NT$275</p>
+          </li>
+          <li class="price-card" data-start="2027-03-01">
+            <p class="price-status"><span class="status-badge">即將開始</span></p>
+            <h3 class="price-name">原價</h3>
+            <p class="price-period"><span class="visually-hidden">購買期間：</span>2027/3/1 起</p>
+            <p class="price-amount"><span class="price-cur">NT$</span><span class="price-num">2,750</span></p>
+            <p class="price-save price-save--none">無折扣</p>
+          </li>
+        </ol>
+
+        <!-- TODO(待確認): 計價單位、方案包含的內容、購買按鈕連結 -->
+        <div class="price-pending reveal">
+          <p class="pending">〔待確認：計價單位（每間教會／每套）〕</p>
+          <p class="pending">〔待確認：方案包含的內容〕</p>
+          <a class="btn btn-primary" href="#" data-soon="購買連結待確認">立即購買</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 任務 05：加入會員三步驟 -->
+    <section id="join" class="section section--pink join" aria-labelledby="join-title">
+      <svg class="wave wave--b" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 120V80C280 20 600 0 880 50S1300 110 1440 60V120Z"/></svg>
+      <span class="deco deco-m m-moon tint-white deco--join-line" aria-hidden="true"></span>
+      <img class="deco deco-c deco--join-moon" src="assets/deco/color-02-evil-moon-sunglasses.png" alt="" aria-hidden="true" width="360" height="351">
+      <div class="container split">
+        <header class="section-head reveal">
+          <p class="eyebrow">任務 05</p>
+          <h2 class="section-title" id="join-title">加入會員<br>免費試看</h2>
+        </header>
+        <div class="join-body reveal">
+          <p class="display-zh">加入會員，免費試看部分內容。<br>三步驟，開始試用吧！</p>
+          <ol class="steps" role="list">
+            <li>
+              <h3>註冊會員</h3>
+              <p>填寫 Email 與教會名稱，一分鐘完成。</p>
+            </li>
+            <li>
+              <h3>收信開通</h3>
+              <p>點擊確認信中的連結，登入後就能開始試看。</p>
+            </li>
+            <li>
+              <h3>和同工一起試看</h3>
+              <!-- TODO(待確認): 試看範圍 -->
+              <p>和同工一起看看活動內容，評估是否適合你們的教會。<span class="pending">〔待確認：試看範圍〕</span></p>
+            </li>
+          </ol>
+          <a class="btn btn-primary" href="#" data-soon="會員註冊即將開放"><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>加入會員</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 任務 06：聯絡我們 CTA -->
+    <section id="contact-cta" class="section section--bg contact-cta" aria-labelledby="contact-cta-title">
+      <svg class="wave wave--c" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 120V50C300 110 700 110 1000 60S1340 10 1440 40V120Z"/></svg>
+      <div class="container cta-layout">
+        <div class="cta-art" aria-hidden="true">
+          <span class="cta-planet"></span>
+          <img class="cta-ship" src="assets/deco/color-01-spaceship.png" alt="" width="360" height="288" loading="lazy">
+          <img class="cta-earth" src="assets/deco/color-05-earth.png" alt="" width="360" height="353" loading="lazy">
+          <span class="deco-m m-star tint-purple cta-star" aria-hidden="true"></span>
+        </div>
+        <div class="cta-panel reveal">
+          <span class="deco-m m-galaxy tint-white cta-panel-galaxy" aria-hidden="true"></span>
+          <p class="eyebrow eyebrow--light">任務 06</p>
+          <h2 class="section-title" id="contact-cta-title">聯絡我們</h2>
+          <h3>教會需要完整教材？</h3>
+          <p class="cta-text">我們會依教會的班級規模提供方案說明，也歡迎詢問試用與使用上的任何問題。</p>
+          <a class="btn btn-primary" href="contact.html"><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>前往聯絡我們</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/img/logo-wayfinders.png" alt="天路尋航 We Wayfinders" width="1642" height="732" loading="lazy">
+        <p class="footer-info"><span>公司名稱：天路尋航有限公司</span><span>統一編號：62084193</span></p>
+        <!-- TODO(待確認): 頁尾聯絡資訊、社群連結 -->
+        <p class="footer-pending">〔待確認：聯絡資訊、社群連結〕</p>
+      </div>
+      <nav class="footer-nav" aria-label="頁尾導覽">
+        <div>
+          <p class="footer-nav-title"><a href="index.html">復活號</a></p>
+          <ul role="list">
+            <li><a href="index.html#pain">痛點共鳴</a></li>
+            <li><a href="index.html#story">伊斯特號故事介紹</a></li>
+            <li><a href="index.html#inside">教案裡面包含什麼</a></li>
+            <li><a href="index.html#pricing">價格方案</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-nav-title"><a href="about.html">關於我們</a></p>
+          <ul role="list">
+            <li><a href="about.html#mission">理念</a></li>
+            <li><a href="about.html#team">團隊</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-nav-title"><a href="articles.html">教學錦囊</a></p>
+          <ul role="list">
+            <li><a href="articles.html">文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-nav-title">更多</p>
+          <ul role="list">
+            <li><a href="faq.html">常見問題</a></li>
+            <li><a href="contact.html">聯絡我們</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="footer-copy">© <span data-year>2026</span> 天路尋航 We Wayfinders</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="回到頁面頂端">
+    <svg aria-hidden="true"><use href="#icon-arrow-up"/></svg>
+  </button>
+
+  <div class="toast-region" role="status" aria-live="polite">
+    <div class="toast"></div>
+  </div>
+</body>
+</html>

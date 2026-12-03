@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>關於我們｜復活號</title>
+  <meta name="description" content="關於我們頁面建置中，敬請期待。復活號：給中小型教會的半天復活節活動教材。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400..900&family=Huninn&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body class="page-wip">
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="M12 1.5Q13.8 10.2 22.5 12Q13.8 13.8 12 22.5Q10.2 13.8 1.5 12Q10.2 10.2 12 1.5Z" fill="currentColor"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="M6 12.5l4 4L18 8" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="container-wide header-inner">
+      <a class="brand" href="index.html" aria-label="復活號 首頁">
+        <img src="assets/img/logo-fuhuohao.png" alt="復活號" width="600" height="270">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="開啟選單">
+        <svg class="icon-when-closed" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon-when-open" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <nav class="site-nav" id="site-menu" aria-label="主選單">
+        <ul class="nav-list">
+          <li class="nav-item has-sub">
+            <a class="nav-link" href="index.html">復活號</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-home"><svg aria-hidden="true"><use href="#icon-down"/></svg><span class="visually-hidden">展開「復活號」子選單</span></button>
+            <ul class="sub-menu" id="sub-home">
+              <li><a href="index.html#pain">痛點共鳴</a></li>
+              <li><a href="index.html#story">伊斯特號故事介紹</a></li>
+              <li><a href="index.html#inside">教案裡面包含什麼</a></li>
+              <li><a href="index.html#pricing">價格方案</a></li>
+            </ul>
+          </li>
+          <li class="nav-item is-current has-sub">
+            <a class="nav-link" aria-current="page" href="about.html">關於我們</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-about"><svg aria-hidden="true"><use href="#icon-down"/></svg><span class="visually-hidden">展開「關於我們」子選單</span></button>
+            <ul class="sub-menu" id="sub-about">
+              <li><a href="about.html#mission">理念</a></li>
+              <li><a href="about.html#team">團隊</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="articles.html">教學錦囊</a></li>
+          <li class="nav-item has-sub">
+            <button class="nav-link sub-toggle sub-toggle--label" type="button" aria-expanded="false" aria-controls="sub-more">更多<svg aria-hidden="true"><use href="#icon-down"/></svg></button>
+            <ul class="sub-menu" id="sub-more">
+              <li><a href="faq.html">常見問題</a></li>
+              <li><a href="contact.html">聯絡我們</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <!-- TODO(待確認): 加入會員、登入的連結目標 -->
+          <a class="btn btn-primary btn-sm" href="#" data-soon="會員註冊即將開放">加入會員</a>
+          <a class="nav-login" href="#" data-soon="會員登入即將開放">登入</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="wip" aria-labelledby="wip-title">
+      <svg class="hero-blob" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M1040 0H1440V900H0V760C140 700 230 600 360 590C520 578 600 690 780 650C960 610 950 470 1060 380C1170 290 1240 330 1300 220C1350 130 1250 60 1040 0Z"/></svg>
+      <div class="container wip-inner">
+        <img class="wip-art" src="assets/deco/color-08-helmet.png" alt="" aria-hidden="true">
+        <img class="wip-logo" src="assets/img/logo-wayfinders.png" alt="天路尋航 We Wayfinders" width="1642" height="732">
+        <h1 class="wip-title" id="wip-title">關於我們</h1>
+        <p class="wip-text">此頁面建置中，敬請期待</p>
+        <a class="btn btn-primary" href="index.html"><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>回首頁</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/img/logo-wayfinders.png" alt="天路尋航 We Wayfinders" width="1642" height="732" loading="lazy">
+        <p class="footer-info"><span>公司名稱：天路尋航有限公司</span><span>統一編號：62084193</span></p>
+        <!-- TODO(待確認): 頁尾聯絡資訊、社群連結 -->
+        <p class="footer-pending">〔待確認：聯絡資訊、社群連結〕</p>
+      </div>
+      <nav class="footer-nav" aria-label="頁尾導覽">
+        <div>
+          <p class="footer-nav-title"><a href="index.html">復活號</a></p>
+          <ul role="list">
+            <li><a href="index.html#pain">痛點共鳴</a></li>
+            <li><a href="index.html#story">伊斯特號故事介紹</a></li>
+            <li><a href="index.html#inside">教案裡面包含什麼</a></li>
+            <li><a href="index.html#pricing">價格方案</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-nav-title"><a href="about.html">關於我們</a></p>
+          <ul role="list">
+            <li><a href="about.html#mission">理念</a></li>
+            <li><a href="about.html#team">團隊</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-nav-title"><a href="articles.html">教學錦囊</a></p>
+          <ul role="list">
+            <li><a href="articles.html">文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-nav-title">更多</p>
+          <ul role="list">
+            <li><a href="faq.html">常見問題</a></li>
+            <li><a href="contact.html">聯絡我們</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="footer-copy">© <span data-year>2026</span> 天路尋航 We Wayfinders</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="回到頁面頂端">
+    <svg aria-hidden="true"><use href="#icon-arrow-up"/></svg>
+  </button>
+
+  <div class="toast-region" role="status" aria-live="polite">
+    <div class="toast"></div>
+  </div>
+</body>
+</html>
