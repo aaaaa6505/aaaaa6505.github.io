@@ -194,10 +194,12 @@
   // 第一屏 KV：太空船飛完後才出現
   var kv = hero && hero.querySelector('.hero-media--kv');
   function showKV() { if (kv) kv.classList.add('is-in'); }
+  // 第一屏背景小圖示：太空船飛完後才依序淡入
+  function showHeroIcons() { if (hero) hero.classList.add('icons-in'); }
 
   function launchShip() {
-    if (!hero || !ship || reduceMotion.matches || !ship.animate) { showKV(); return; }
-    if ((window.scrollY || 0) > hero.offsetHeight * 0.6) { showKV(); return; } // 載入時不在 Hero 就不播
+    if (!hero || !ship || reduceMotion.matches || !ship.animate) { showKV(); showHeroIcons(); return; }
+    if ((window.scrollY || 0) > hero.offsetHeight * 0.6) { showKV(); showHeroIcons(); return; } // 載入時不在 Hero 就不播
     var w = hero.clientWidth, h = hero.clientHeight;
     var size = ship.getBoundingClientRect().width || 140;
     var p0 = { x: -0.10 * w, y: 0.92 * h };
@@ -231,8 +233,9 @@
     var flight = ship.animate(frames, { duration: duration, easing: 'cubic-bezier(.45,.05,.55,.95)', fill: 'forwards', delay: 350 });
     // 火箭飛到約 75% 時開始淡入 KV；動畫結束時再保險呼叫一次
     setTimeout(showKV, 350 + duration * 0.75);
-    if (flight.finished) flight.finished.then(showKV, showKV);
-    else flight.onfinish = showKV;
+    function onLanded() { showKV(); showHeroIcons(); }
+    if (flight.finished) flight.finished.then(onLanded, onLanded);
+    else flight.onfinish = onLanded;
 
     if (trail) {
       trail.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
@@ -248,9 +251,10 @@
     if (ship.complete) launchShip();
     else {
       ship.addEventListener('load', launchShip, { once: true });
-      ship.addEventListener('error', showKV, { once: true });
+      ship.addEventListener('error', function () { showKV(); showHeroIcons(); }, { once: true });
     }
   } else {
     showKV();
+    showHeroIcons();
   }
 })();

@@ -285,6 +285,15 @@ main { display: block; outline: none; }
 @keyframes kv-in-fallback { from { opacity: 0; } to { opacity: 1; } }
 .kv-wait .hero-media--kv { opacity: 0; animation: kv-in-fallback 1.6s ease 6s forwards; }
 .kv-wait .hero-media--kv.is-in { animation: kv-in 1.6s ease-in-out forwards; }
+/* 第一屏背景小圖示：太空船飛完後（JS 加上 .hero.icons-in）才依序淡入；JS 沒執行時 7 秒後自動出現 */
+@keyframes bi-in { from { opacity: 0; } to { opacity: calc(var(--icon-alpha, .8) * var(--icon-fade, 1)); } }
+@keyframes bi-in-fallback { from { opacity: 0; } to { opacity: calc(var(--icon-alpha, .8) * var(--icon-fade, 1)); } }
+.kv-wait .hero .bg-icon { opacity: 0; animation: bi-in-fallback 1.4s ease 7s both; }
+.kv-wait .hero .bg-icon.bi-sway { animation: bi-in-fallback 1.4s ease 7s both, bi-sway 3.5s ease-in-out infinite alternate; }
+.kv-wait .hero.icons-in .bg-icon { animation: bi-in 1.4s ease calc(var(--in, 0) * 220ms) both; }
+.kv-wait .hero.icons-in .bg-icon.bi-sway { animation: bi-in 1.4s ease calc(var(--in, 0) * 220ms) both, bi-sway 3.5s ease-in-out infinite alternate; }
+.hero [data-bi="H3"] { --in: 0; } .hero [data-bi="H5"] { --in: 1; } .hero [data-bi="H1"] { --in: 2; }
+.hero [data-bi="H2"] { --in: 3; } .hero [data-bi="H4"] { --in: 4; }
 .hero-copy { position: relative; }
 .hero-eyebrow { margin-bottom: 18px; }
 .hero-title {
