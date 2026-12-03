@@ -114,10 +114,27 @@
     });
   });
 
+  /* ---------- 避免中文段落最後一行只剩一兩個字 ----------
+     text-wrap: pretty 對中文效果有限：把每段最後 4 個字（含標點）綁在一起，最後一行至少會有 3 個字 */
+  document.querySelectorAll('main p, main li, main dd, main td, main summary').forEach(function (el) {
+    if (el.querySelector('p, li, ul, ol')) return; // 只處理最內層的文字區塊
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), node, last = null;
+    while ((node = walker.nextNode())) { if (node.data.trim()) last = node; }
+    if (!last || last.parentNode.classList && last.parentNode.classList.contains('nobr')) return;
+    var text = last.data.replace(/\s+$/, '');
+    if (text.length < 6 || !/[㐀-鿿]/.test(text.slice(-4))) return;
+    if (/flex|grid/.test(getComputedStyle(last.parentNode).display)) return; // flex 容器內多一個 span 會變成獨立項目、產生間距
+    var tail = document.createElement('span');
+    tail.className = 'nobr';
+    tail.textContent = text.slice(-4);
+    last.data = text.slice(0, -4);
+    last.parentNode.insertBefore(tail, last.nextSibling);
+  });
+
   /* ---------- 版權年份 ---------- */
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
-  /* ---------- 價格方案：依今天日期標示階段（可用 ?today=2027-02-10 測試） ---------- */
+  /* ---------- 價格方案：依今天日期自動標示階段（2027/1/1 上線當天早早鳥即開賣） ---------- */
   function parseDate(s) {
     if (!s) return null;
     var p = s.split('-');
@@ -125,8 +142,7 @@
   }
   var cards = document.querySelectorAll('.price-card');
   if (cards.length) {
-    var q = new URLSearchParams(window.location.search).get('today');
-    var today = (q && /^\d{4}-\d{2}-\d{2}$/.test(q)) ? parseDate(q) : new Date();
+    var today = new Date();
     var now = new Date(today.getFullYear(), today.getMonth(), today.getDate());
     cards.forEach(function (card) {
       var start = parseDate(card.getAttribute('data-start'));
