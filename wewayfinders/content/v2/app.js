@@ -62,4 +62,10 @@ if(sideLinks.length&&'IntersectionObserver' in window){
 // Preserve and operate the 29 original total-organizer checklists.
 $$('.task-row input[type=checkbox]').forEach((input,i)=>{const k=':task-'+i;input.disabled=false;input.checked=store(k)==='true';input.closest('.task-row')?.classList.toggle('is-done',input.checked);
  input.addEventListener('change',()=>{store(k,input.checked);input.closest('.task-row')?.classList.toggle('is-done',input.checked)})});
+// 回頂端浮動按鈕：捲動超過 400px 才出現；點擊後捲回頂端，焦點移到頁首第一個連結，鍵盤使用者不會停在頁尾。
+const toTop=$('.back-to-top');
+if(toTop){const reducedTop=matchMedia('(prefers-reduced-motion: reduce)');let shown=false;
+ const sync=()=>{const on=window.scrollY>400;if(on===shown)return;shown=on;if(on){toTop.hidden=false;requestAnimationFrame(()=>toTop.classList.add('is-shown'))}else{toTop.classList.remove('is-shown');if(document.activeElement===toTop)toTop.blur();setTimeout(()=>{if(!shown)toTop.hidden=true},220)}};
+ toTop.addEventListener('click',()=>{window.scrollTo({top:0,behavior:reducedTop.matches?'instant':'smooth'});($('.site-header a[href]')||$('main [tabindex="0"], main a[href], main button'))?.focus({preventScroll:true})});
+ addEventListener('scroll',sync,{passive:true});sync()}
 })();

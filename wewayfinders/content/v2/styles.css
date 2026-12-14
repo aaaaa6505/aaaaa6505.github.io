@@ -494,3 +494,17 @@ a.anchor-highlight:focus-visible{outline:3px solid var(--purple);outline-offset:
 .page-next a.page-next-button .ico{width:18px;height:18px}
 @media(prefers-reduced-motion:reduce){.page-next a.page-next-button{transition:none}}
 
+/* ===== v2：回頂端浮動按鈕（12/15）===== */
+.back-to-top{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:90;display:grid;place-items:center;width:48px;height:48px;padding:0;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--purple);cursor:pointer;box-shadow:0 8px 20px -10px rgba(82,57,97,.45);opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s,background-color .2s,color .2s}
+.back-to-top[hidden]{display:none}
+.back-to-top.is-shown{opacity:1;transform:none}
+.back-to-top:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
+.back-to-top:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+.back-to-top .ico{width:22px;height:22px}
+.video-shell .back-to-top{background:rgba(15,26,74,.85);border-color:rgba(255,255,255,.22);color:#fff;box-shadow:0 8px 20px -10px rgba(0,0,0,.7)}
+.video-shell .back-to-top:hover{background:#fff;color:#0f1a4a;border-color:#fff}
+.video-shell .back-to-top:focus-visible{outline-color:var(--space-focus,#fff)}
+@media(max-width:760px){.back-to-top{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
+@media print{.back-to-top{display:none!important}}
+
