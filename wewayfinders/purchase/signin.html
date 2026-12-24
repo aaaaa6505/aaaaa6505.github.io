@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>註冊／登入頁（製作中）｜復活號</title>
+<link rel="icon" type="image/png" href="content/assets/resurrection-easter-logo.png">
+<style>body{max-width:560px;margin:0 auto;padding:48px 20px;background:#F7F8FC;color:#302739;font:16px/1.8 'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif}h1{color:#523961;font-size:26px}a,button{color:#844086;font:inherit;font-weight:700}</style>
+<script src="shared/store.js"></script></head><body><main>
+<h1>註冊／登入頁</h1><p>暫用頁：階段 3 會換成正式畫面，現在只用來確認連結和來源正確。</p><div id="info"></div></main>
+<script>const next=Wayfinders.safeNext(new URLSearchParams(location.search).get('next')),box=document.getElementById('info');
+const t=document.createElement('p');t.id='next';t.textContent='完成後回到：'+next;const b=document.createElement('button');b.type='button';b.textContent='以免費會員繼續';
+b.addEventListener('click',()=>{Wayfinders.signInDemo();location.href=next});box.append(t,b);</script><script src="shared/devbar.js"></script></body></html>
