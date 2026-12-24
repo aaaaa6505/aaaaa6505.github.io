@@ -1,0 +1,13 @@
+/* 帳號選單：教材頁和購買流程共用。顏色用各頁 :root 的品牌變數 */
+.account{position:relative;flex:none}
+.header-actions .account-button{justify-content:center;width:40px;min-height:40px;padding:0;border:0;border-radius:9px;background:transparent;color:var(--deep)}
+.account-button:hover,.account-button[aria-expanded=true]{background:var(--soft);color:var(--purple)}
+.account-button .ico{width:22px;height:22px}
+.account-menu{position:absolute;z-index:120;top:calc(100% + 10px);right:0;width:max-content;min-width:210px;max-width:calc(100vw - 24px);box-sizing:border-box;padding:14px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:0 12px 34px rgba(82,57,97,.16);color:var(--ink)}
+.account-menu p{margin:0;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.account-menu .account-email{font-weight:750;color:var(--deep)}
+.account-menu .account-status{margin-bottom:8px;color:var(--muted);font-size:13px}
+.header-actions .account-menu a,.header-actions .account-menu button{display:flex;align-items:center;width:100%;min-height:42px;box-sizing:border-box;padding:0 8px;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;color:var(--deep);font-size:14px;font-weight:750;text-align:left}
+.header-actions .account-menu a:hover,.header-actions .account-menu button:hover{background:var(--soft)}
+@media(max-width:380px){.header-actions .account-button{width:34px}}
+@media(max-width:345px){.easter-brand img{width:108px}}   /* 多了帳號選單，最小的手機要再縮 Logo */
